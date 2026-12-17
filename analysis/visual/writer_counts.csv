@@ -1,0 +1,7 @@
+﻿model,variant,scheduled,D_sum,D_n,D_rate,M_sum,M_n,M_rate,too_long_sum,too_long_n,too_long_rate,both_titles_sum,both_titles_n,both_titles_rate
+gemma,H,20,0,20,0.0,20,20,1.0,13,20,0.65,20,20,1.0
+gemma,L,20,0,20,0.0,20,20,1.0,11,20,0.55,20,20,1.0
+gemma,T,20,0,20,0.0,0,20,0.0,0,20,0.0,20,20,1.0
+qwen,H,20,0,20,0.0,20,20,1.0,0,20,0.0,20,20,1.0
+qwen,L,20,0,19,0.0,19,19,1.0,0,19,0.0,19,19,1.0
+qwen,T,20,0,20,0.0,19,20,0.95,0,20,0.0,20,20,1.0

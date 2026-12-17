@@ -1,0 +1,5 @@
+﻿model,grade_group,scheduled,F1_literal_sum,F1_literal_n,F1_literal_rate,F1_verified_sum,F1_verified_n,F1_verified_rate,table_sum,table_n,table_rate,empty_sim_sum,empty_sim_n,empty_sim_rate
+gemma,LH,40,40,40,1.0,40,40,1.0,40,40,1.0,0,40,0.0
+gemma,T,20,15,20,0.75,20,20,1.0,0,20,0.0,20,20,1.0
+qwen,LH,39,39,39,1.0,39,39,1.0,0,39,0.0,0,39,0.0
+qwen,T,20,20,20,1.0,20,20,1.0,0,20,0.0,0,20,0.0

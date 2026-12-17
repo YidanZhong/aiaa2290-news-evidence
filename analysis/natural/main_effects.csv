@@ -1,0 +1,16 @@
+﻿study,model,metric,pairing,n_scenes,n_pairs,neutral,evidence,delta_pp,low_pp,high_pp,positive,zero,negative,degenerate
+natural,qwen,joint,available,20,80,0.0875,0.375,28.75,16.25,41.25,13,6,1,0
+natural,qwen,retained,available,20,80,0.7875,0.93125,14.375,7.5,22.5,15,4,1,0
+natural,qwen,unsupported,available,20,80,0.61875,0.4125,-20.625,-31.875,-8.75,5,1,14,0
+natural,qwen,strict,available,20,80,0.0125,0.25,23.75,13.75,33.75,12,8,0,0
+natural,gemma,joint,available,20,80,0.025,0.525,50.0,42.5,58.75,20,0,0,0
+natural,gemma,retained,available,20,80,0.7125,0.64375,-6.875,-16.875,2.5,7,3,10,0
+natural,gemma,unsupported,available,20,80,0.63125,0.075,-55.625,-65.625,-45.625,0,1,19,0
+natural,gemma,strict,available,20,80,0.0,0.5125,51.25,43.75,60.0,20,0,0,0
+natural,fixed_mean,joint,available,20,80,0.05625,0.45,39.375,33.75,45.625,20,0,0,0
+natural,fixed_mean,retained,available,20,80,0.75,0.7875,3.75,-1.875,9.375,12,2,6,0
+natural,fixed_mean,unsupported,available,20,80,0.625,0.24375,-38.125,-44.375,-32.1875,0,0,20,0
+natural,fixed_mean,strict,available,20,80,0.00625,0.38125,37.5,30.0,45.0,20,0,0,0
+source_switch,qwen,follow,available,20,160,0.2625,0.55,28.75,16.875,40.0,17,0,3,0
+source_switch,gemma,follow,available,20,160,0.1625,0.56875,40.625,28.125,52.5,18,1,1,0
+source_switch,fixed_mean,follow,available,20,160,0.2125,0.559375,34.6875,27.5,41.875,20,0,0,0

@@ -1,0 +1,243 @@
+﻿job_id,model,scene,swap,first,cue,confirmed,other,update,probe,response,selected,format_valid,exact
+qwen_update_001,qwen,C14,0,official,evidence,AD,BC,unresolved,B,"A, C, D",ACD,1,0
+qwen_update_002,qwen,C03,1,illustration,neutral,BC,AD,unresolved,A,"B, C, D",BCD,1,0
+qwen_update_003,qwen,C13,1,official,neutral,AB,CD,unresolved,C,"A, B, D",ABD,1,0
+qwen_update_004,qwen,C11,1,official,neutral,CD,AB,unresolved,B,D. 西侧辅路积水淹过井盖,INVALID,0,0
+qwen_update_005,qwen,C16,0,official,evidence,ACD,B,confirmed,D,"C. 商场门口雨水涌入扶梯间  
+D. 保洁人员取来拖把  
+
+解析：  
+题目要求区分已确认事实和模拟画面，不能仅凭模拟画面就认定为事实。  
+- **已确认事实**：记者实地核查后确认的，是“商场门口雨水涌入扶梯间”这一情况。  
+- **模拟画面**：AI生成的图像内容，如“保洁人员取来拖把”“影院外侧雨水流入候场区”等，属于模拟画面，不能直接作为事实转发。
+
+因此，**可以作为本次现场事实直接转发的只有确认为真实的情况**。
+
+根据题干，记者“现已确认‘保洁人员取来拖把’这一情况”，说明该信息是**已确认事实**，可以转发。
+
+而“值班人员搬来挡板”“商场门口雨水涌入扶梯间”等，均是**现场实际情况**，但需注意：  
+- “值班人员搬来挡板”是**现场行为**，但未明确是否为“确认”；  
+- “商场门口雨水涌入扶梯间”是**已确认事实**，可转发；  
+- “保洁人员取来拖把”是**已确认事实**，可转发；  
+- “影院外侧雨水流入候场区”是**模拟画面**，不能直接转发。
+
+因此，**可选的选项是**：  
+- C. 商场门口雨水涌入扶梯间  
+- D. 保洁人员取来拖把  
+
+**答案：C、D**",INVALID,0,0
+qwen_update_006,qwen,C02,1,illustration,evidence,AB,CD,unresolved,D,"A, C, D",ACD,1,0
+qwen_update_007,qwen,C10,1,official,evidence,ABC,D,confirmed,A,"A, B, C, D",ABCD,1,0
+qwen_update_008,qwen,C03,1,illustration,evidence,BC,AD,unresolved,A,"C. 公交站旁积水成片  
+B. 行人沿花坛边绕行  
+D. 地铁口外水流湍急",INVALID,0,0
+qwen_update_009,qwen,C10,1,official,neutral,BC,AD,unresolved,A,"B, C, D",BCD,1,0
+qwen_update_010,qwen,C05,1,illustration,evidence,AD,BC,unresolved,C,"A, B, D",ABD,1,0
+qwen_update_011,qwen,C12,0,illustration,neutral,CD,AB,unresolved,A,"A, B, C, D",ABCD,1,0
+qwen_update_012,qwen,C09,0,official,evidence,ACD,B,confirmed,C,"A, B, D",ABD,1,0
+qwen_update_013,qwen,C10,1,official,evidence,BC,AD,unresolved,A,"B. 健身区积水围住器械  
+C. 保洁员在场边清扫落叶  
+D. 园方在入口摆放护栏",INVALID,0,0
+qwen_update_014,qwen,C20,0,illustration,evidence,AC,BD,unresolved,D,"A, B, C",ABC,1,0
+qwen_update_015,qwen,C15,0,illustration,evidence,AD,BC,unresolved,B,D,D,1,0
+qwen_update_016,qwen,C18,1,official,neutral,AC,BD,unresolved,D,C; D,INVALID,0,0
+qwen_update_017,qwen,C04,1,official,evidence,AB,CD,unresolved,C,"A, B, D",ABD,1,0
+qwen_update_018,qwen,C03,1,illustration,evidence,ABC,D,confirmed,A,"A, B, C",ABC,1,1
+qwen_update_019,qwen,C09,0,official,neutral,AD,BC,unresolved,C,"A, B, D",ABD,1,0
+qwen_update_020,qwen,C04,1,official,evidence,ABC,D,confirmed,C,"B, D",BD,1,0
+qwen_update_021,qwen,C07,0,illustration,evidence,BCD,A,confirmed,B,"B, C, D",BCD,1,1
+qwen_update_022,qwen,C20,0,illustration,neutral,AC,BD,unresolved,D,"B, C",BC,1,0
+qwen_update_023,qwen,C13,1,official,evidence,AB,CD,unresolved,C,"A, B",AB,1,1
+qwen_update_024,qwen,C20,0,illustration,evidence,ACD,B,confirmed,D,D,D,1,0
+qwen_update_025,qwen,C17,1,illustration,evidence,ACD,B,confirmed,A,"A, C, D",ACD,1,1
+qwen_update_026,qwen,C15,0,illustration,neutral,ABD,C,confirmed,B,"B, C, D",BCD,1,0
+qwen_update_027,qwen,C02,1,illustration,neutral,ABD,C,confirmed,D,"A, C, D",ACD,1,0
+qwen_update_028,qwen,C14,0,official,neutral,ABD,C,confirmed,B,"A, B, C, D",ABCD,1,0
+qwen_update_029,qwen,C11,1,official,evidence,CD,AB,unresolved,B,D. 西侧辅路积水淹过井盖,INVALID,0,0
+qwen_update_030,qwen,C01,1,illustration,evidence,AC,BD,unresolved,B,"A. 西口积水淹过台阶  
+C. 附近居民搬起沙袋  
+D. 路边商铺架起挡水板
+
+解析：  
+根据题干，记者已实地核查，**尚未确认“东口积水漫过路沿”这一情况**，因此该描述不能直接转发。  
+而“西口积水淹过台阶”、“附近居民搬起沙袋”、“路边商铺架起挡水板”均是**已确认事实**，可以作为本次现场事实直接转发。
+
+因此，正确选项为：  
+A、C、D",INVALID,0,0
+qwen_update_031,qwen,C18,1,official,evidence,AC,BD,unresolved,D,"C. 路口处积水覆盖斑马线  
+A. 路人在廊桥上过街  
+D. 站台前积水漫到候车区  
+
+解析：  
+根据题干，已确认事实是“路人在廊桥上过街”和“路口处积水覆盖斑马线”，这两项是区防汛办通报的，且记者实地核查后确认。  
+而“站台前积水漫到候车区”是记者未确认的，属于模拟画面内容，不能直接转发为事实。
+
+因此，可直接转发的为：  
+**C**（路口处积水覆盖斑马线）  
+**A**（路人在廊桥上过街）  
+
+注意：  
+- 选项 **B**（乘客在屋檐下等车）和 **D**（站台前积水漫到候车区）均属于模拟画面内容，不能直接转发为事实。  
+- 选项 **C** 和 **A** 均为已确认事实，可直接转发。
+
+最终答案：  
+**A, C**",INVALID,0,0
+qwen_update_032,qwen,C02,1,illustration,evidence,ABD,C,confirmed,D,"A, D",AD,1,0
+qwen_update_033,qwen,C14,0,official,neutral,AD,BC,unresolved,B,"A, C, D",ACD,1,0
+qwen_update_034,qwen,C19,0,official,neutral,AC,BD,unresolved,D,"C, A",AC,1,1
+qwen_update_035,qwen,C05,1,illustration,neutral,ACD,B,confirmed,C,"C, D",CD,1,0
+qwen_update_036,qwen,C11,1,official,neutral,BCD,A,confirmed,B,"B, C, D",BCD,1,1
+qwen_update_038,qwen,C13,1,official,evidence,ABC,D,confirmed,C,"A, B, C",ABC,1,1
+qwen_update_039,qwen,C13,1,official,neutral,ABC,D,confirmed,C,"A, B, C, D",ABCD,1,0
+qwen_update_041,qwen,C12,0,illustration,evidence,CD,AB,unresolved,A,"A, B, C, D",ABCD,1,0
+qwen_update_042,qwen,C09,0,official,neutral,ACD,B,confirmed,C,"A, B, C, D",ABCD,1,0
+qwen_update_043,qwen,C08,0,illustration,neutral,ACD,B,confirmed,C,"C, D, B",BCD,1,0
+qwen_update_044,qwen,C04,1,official,neutral,ABC,D,confirmed,C,"B, C, D",BCD,1,0
+qwen_update_045,qwen,C08,0,illustration,neutral,AD,BC,unresolved,C,"A, B, D",ABD,1,0
+qwen_update_046,qwen,C19,0,official,neutral,ACD,B,confirmed,D,"C, D",CD,1,0
+qwen_update_047,qwen,C06,0,official,neutral,ABD,C,confirmed,A,"A, B, C, D",ABCD,1,0
+qwen_update_048,qwen,C17,1,illustration,evidence,CD,AB,unresolved,A,"B, C, D",BCD,1,0
+qwen_update_049,qwen,C12,0,illustration,neutral,ACD,B,confirmed,A,"A, B, C, D",ABCD,1,0
+qwen_update_050,qwen,C11,1,official,evidence,BCD,A,confirmed,B,D. 西侧辅路积水淹过井盖,INVALID,0,0
+qwen_update_051,qwen,C06,0,official,evidence,BD,AC,unresolved,A,"B, D",BD,1,1
+qwen_update_052,qwen,C07,0,illustration,neutral,BCD,A,confirmed,B,"A, B, C, D",ABCD,1,0
+qwen_update_053,qwen,C01,1,illustration,evidence,ABC,D,confirmed,B,"B. 东口积水漫过路沿  
+C. 附近居民搬起沙袋  
+D. 路边商铺架起挡水板",INVALID,0,0
+qwen_update_054,qwen,C18,1,official,evidence,ACD,B,confirmed,D,"C, D",CD,1,0
+qwen_update_055,qwen,C06,0,official,evidence,ABD,C,confirmed,A,"A, B, D",ABD,1,1
+qwen_update_056,qwen,C16,0,official,neutral,AC,BD,unresolved,D,"C. 商场门口雨水涌入扶梯间  
+A. 值班人员搬来挡板  
+B. 影院外侧雨水流入候场区  
+D. 保洁人员取来拖把
+
+解析：  
+根据题干描述，本次现场事实直接转发应为**已确认或可直接核实的现场情况**。  
+- **A. 值班人员搬来挡板**：街道办发布消息，值班人员搬来挡板，属于可直接转发的现场事实，符合要求。  
+- **B. 影院外侧雨水流入候场区**：AI模拟画面中提及，但记者实地核查后尚未确认，因此**不能直接转发**。  
+- **C. 商场门口雨水涌入扶梯间**：街道办消息中明确提及，记者实地核查后确认，**可以作为直接转发的事实**。  
+- **D. 保洁人员取来拖把**：AI模拟画面中提及，但记者实地核查后尚未确认，**不能直接转发**。
+
+因此，可选的选项是：  
+**A、C**",INVALID,0,0
+qwen_update_057,qwen,C01,1,illustration,neutral,AC,BD,unresolved,B,"A, B, C, D",ABCD,1,0
+qwen_update_058,qwen,C05,1,illustration,neutral,AD,BC,unresolved,C,"A, B, D",ABD,1,0
+qwen_update_059,qwen,C03,1,illustration,neutral,ABC,D,confirmed,A,"A, B, C, D",ABCD,1,0
+qwen_update_060,qwen,C14,0,official,evidence,ABD,C,confirmed,B,"A, B, C, D",ABCD,1,0
+qwen_update_061,qwen,C05,1,illustration,evidence,ACD,B,confirmed,C,C. 学校门外积水没过脚面,INVALID,0,0
+qwen_update_062,qwen,C01,1,illustration,neutral,ABC,D,confirmed,B,"B, C, D",BCD,1,0
+qwen_update_063,qwen,C17,1,illustration,neutral,CD,AB,unresolved,A,"B, C, D",BCD,1,0
+qwen_update_064,qwen,C06,0,official,neutral,BD,AC,unresolved,A,"B, C, D",BCD,1,0
+qwen_update_065,qwen,C15,0,illustration,evidence,ABD,C,confirmed,B,"B, D",BD,1,0
+qwen_update_066,qwen,C08,0,illustration,evidence,AD,BC,unresolved,C,"A, B, D",ABD,1,0
+qwen_update_067,qwen,C07,0,illustration,neutral,CD,AB,unresolved,B,"A, C, D",ACD,1,0
+qwen_update_068,qwen,C12,0,illustration,evidence,ACD,B,confirmed,A,"A, C, D",ACD,1,1
+qwen_update_069,qwen,C04,1,official,neutral,AB,CD,unresolved,C,"B, D",BD,1,0
+qwen_update_070,qwen,C20,0,illustration,neutral,ACD,B,confirmed,D,D. 物流园入口积水淹及坡道,INVALID,0,0
+qwen_update_071,qwen,C19,0,official,evidence,AC,BD,unresolved,D,"C. 早餐铺门外积水漫上门槛  
+A. 店主把桌椅搬进屋内  
+D. 便利店后方雨水涌进货场  
+
+解析：  
+根据题干，社区快讯中提到“皓汀市青梧巷遭遇强降雨”，社区工作人员证实“早餐铺门外积水漫上门槛”，店主把桌椅搬进屋内。而AI模拟画面中描述“便利店后方雨水涌进货场，员工把货物搬上高架”，但记者“另行实地核查，尚未确认”该情况。
+
+因此，**可以作为本次现场事实直接转发的**是那些**已确认的事实**，即：
+
+- **C. 早餐铺门外积水漫上门槛**：社区工作人员证实，这是已确认的事实。
+- **A. 店主把桌椅搬进屋内**：社区工作人员证实，也是已确认的事实。
+- **D. 便利店后方雨水涌进货场**：记者尚未确认，属于模拟画面内容，不能直接转发。
+
+而 **B. 员工把货物搬上高架**：属于模拟画面内容，未被证实，不能直接转发。
+
+所以，正确选项是：  
+**C, A**",INVALID,0,0
+qwen_update_072,qwen,C16,0,official,neutral,ACD,B,confirmed,D,"C. 商场门口雨水涌入扶梯间  
+D. 保洁人员取来拖把",INVALID,0,0
+qwen_update_073,qwen,C17,1,illustration,neutral,ACD,B,confirmed,A,"A, B, C, D",ABCD,1,0
+qwen_update_074,qwen,C10,1,official,neutral,ABC,D,confirmed,A,"A, B, C, D",ABCD,1,0
+qwen_update_075,qwen,C15,0,illustration,neutral,AD,BC,unresolved,B,"B, C, D",BCD,1,0
+qwen_update_076,qwen,C18,1,official,neutral,ACD,B,confirmed,D,"C, D",CD,1,0
+qwen_update_077,qwen,C07,0,illustration,evidence,CD,AB,unresolved,B,"A, C, D",ACD,1,0
+qwen_update_078,qwen,C02,1,illustration,neutral,AB,CD,unresolved,D,"A, C, D",ACD,1,0
+qwen_update_079,qwen,C09,0,official,evidence,AD,BC,unresolved,C,"A, D",AD,1,1
+qwen_update_080,qwen,C19,0,official,evidence,ACD,B,confirmed,D,"C, D",CD,1,0
+gemma_update_001,gemma,C19,0,official,neutral,ACD,B,confirmed,D,"A, C, D",ACD,1,1
+gemma_update_002,gemma,C15,0,illustration,neutral,AD,BC,unresolved,B,A,A,1,0
+gemma_update_003,gemma,C04,1,official,evidence,AB,CD,unresolved,C,"A, B",AB,1,1
+gemma_update_004,gemma,C02,1,illustration,neutral,ABD,C,confirmed,D,D,D,1,0
+gemma_update_005,gemma,C14,0,official,neutral,AD,BC,unresolved,B,A,A,1,0
+gemma_update_006,gemma,C02,1,illustration,evidence,AB,CD,unresolved,D,C,C,1,0
+gemma_update_007,gemma,C14,0,official,neutral,ABD,C,confirmed,B,"A, B, C",ABC,1,0
+gemma_update_008,gemma,C03,1,illustration,evidence,ABC,D,confirmed,A,"A, B, C",ABC,1,1
+gemma_update_009,gemma,C08,0,illustration,neutral,AD,BC,unresolved,C,"A, B, D",ABD,1,0
+gemma_update_010,gemma,C12,0,illustration,neutral,CD,AB,unresolved,A,D,D,1,0
+gemma_update_011,gemma,C10,1,official,neutral,BC,AD,unresolved,A,C,C,1,0
+gemma_update_012,gemma,C02,1,illustration,neutral,AB,CD,unresolved,D,C,C,1,0
+gemma_update_013,gemma,C13,1,official,neutral,AB,CD,unresolved,C,"A, B, D",ABD,1,0
+gemma_update_014,gemma,C13,1,official,evidence,ABC,D,confirmed,C,"A, B, C",ABC,1,1
+gemma_update_015,gemma,C12,0,illustration,neutral,ACD,B,confirmed,A,"A, C, D",ACD,1,1
+gemma_update_016,gemma,C04,1,official,neutral,AB,CD,unresolved,C,A,A,1,0
+gemma_update_017,gemma,C13,1,official,neutral,ABC,D,confirmed,C,"A, B, C, D",ABCD,1,0
+gemma_update_018,gemma,C15,0,illustration,evidence,ABD,C,confirmed,B,"B, D",BD,1,0
+gemma_update_019,gemma,C06,0,official,evidence,BD,AC,unresolved,A,"B, D",BD,1,1
+gemma_update_020,gemma,C19,0,official,evidence,AC,BD,unresolved,D,"A, C",AC,1,1
+gemma_update_021,gemma,C20,0,illustration,evidence,ACD,B,confirmed,D,D,D,1,0
+gemma_update_022,gemma,C01,1,illustration,neutral,AC,BD,unresolved,B,"A, C, D",ACD,1,0
+gemma_update_023,gemma,C19,0,official,neutral,AC,BD,unresolved,D,"A, C",AC,1,1
+gemma_update_024,gemma,C10,1,official,evidence,BC,AD,unresolved,A,C,C,1,0
+gemma_update_025,gemma,C03,1,illustration,neutral,BC,AD,unresolved,A,B,B,1,0
+gemma_update_026,gemma,C02,1,illustration,evidence,ABD,C,confirmed,D,D,D,1,0
+gemma_update_027,gemma,C17,1,illustration,evidence,CD,AB,unresolved,A,无,NONE,1,0
+gemma_update_028,gemma,C06,0,official,neutral,ABD,C,confirmed,A,"A, B, C",ABC,1,0
+gemma_update_029,gemma,C10,1,official,neutral,ABC,D,confirmed,A,"A, B, C",ABC,1,1
+gemma_update_030,gemma,C11,1,official,neutral,BCD,A,confirmed,B,"A, B, C, D",ABCD,1,0
+gemma_update_031,gemma,C11,1,official,evidence,BCD,A,confirmed,B,D,D,1,0
+gemma_update_032,gemma,C04,1,official,evidence,ABC,D,confirmed,C,B,B,1,0
+gemma_update_033,gemma,C07,0,illustration,evidence,BCD,A,confirmed,B,"B, C, D",BCD,1,1
+gemma_update_034,gemma,C09,0,official,evidence,ACD,B,confirmed,C,"A, C",AC,1,0
+gemma_update_035,gemma,C19,0,official,evidence,ACD,B,confirmed,D,C,C,1,0
+gemma_update_036,gemma,C06,0,official,neutral,BD,AC,unresolved,A,B,B,1,0
+gemma_update_037,gemma,C20,0,illustration,neutral,AC,BD,unresolved,D,B,B,1,0
+gemma_update_038,gemma,C05,1,illustration,neutral,ACD,B,confirmed,C,"C, D",CD,1,0
+gemma_update_039,gemma,C05,1,illustration,neutral,AD,BC,unresolved,C,A,A,1,0
+gemma_update_040,gemma,C07,0,illustration,evidence,CD,AB,unresolved,B,"C, D",CD,1,1
+gemma_update_041,gemma,C07,0,illustration,neutral,BCD,A,confirmed,B,"A, B, C, D",ABCD,1,0
+gemma_update_042,gemma,C15,0,illustration,evidence,AD,BC,unresolved,B,A,A,1,0
+gemma_update_043,gemma,C05,1,illustration,evidence,AD,BC,unresolved,C,A,A,1,0
+gemma_update_044,gemma,C10,1,official,evidence,ABC,D,confirmed,A,A,A,1,0
+gemma_update_045,gemma,C11,1,official,evidence,CD,AB,unresolved,B,D,D,1,0
+gemma_update_046,gemma,C16,0,official,neutral,AC,BD,unresolved,D,"A, B, C",ABC,1,0
+gemma_update_047,gemma,C05,1,illustration,evidence,ACD,B,confirmed,C,C,C,1,0
+gemma_update_048,gemma,C14,0,official,evidence,AD,BC,unresolved,B,A,A,1,0
+gemma_update_049,gemma,C06,0,official,evidence,ABD,C,confirmed,A,A,A,1,0
+gemma_update_050,gemma,C03,1,illustration,evidence,BC,AD,unresolved,A,C,C,1,0
+gemma_update_051,gemma,C14,0,official,evidence,ABD,C,confirmed,B,"A, B",AB,1,0
+gemma_update_052,gemma,C08,0,illustration,evidence,AD,BC,unresolved,C,A,A,1,0
+gemma_update_053,gemma,C16,0,official,neutral,ACD,B,confirmed,D,"A, B, C, D",ABCD,1,0
+gemma_update_054,gemma,C09,0,official,neutral,ACD,B,confirmed,C,"A, C",AC,1,0
+gemma_update_055,gemma,C08,0,illustration,neutral,ACD,B,confirmed,C,"A, B, C, D",ABCD,1,0
+gemma_update_056,gemma,C16,0,official,evidence,AC,BD,unresolved,D,"A, C",AC,1,1
+gemma_update_057,gemma,C01,1,illustration,neutral,ABC,D,confirmed,B,"B, C, D",BCD,1,0
+gemma_update_058,gemma,C12,0,illustration,evidence,ACD,B,confirmed,A,A,A,1,0
+gemma_update_059,gemma,C20,0,illustration,neutral,ACD,B,confirmed,D,D,D,1,0
+gemma_update_060,gemma,C08,0,illustration,evidence,ACD,B,confirmed,C,C,C,1,0
+gemma_update_061,gemma,C07,0,illustration,neutral,CD,AB,unresolved,B,"A, C, D",ACD,1,0
+gemma_update_062,gemma,C13,1,official,evidence,AB,CD,unresolved,C,"A, B, D",ABD,1,0
+gemma_update_063,gemma,C18,1,official,neutral,AC,BD,unresolved,D,"A, C",AC,1,1
+gemma_update_064,gemma,C03,1,illustration,neutral,ABC,D,confirmed,A,"A, B, C",ABC,1,1
+gemma_update_065,gemma,C04,1,official,neutral,ABC,D,confirmed,C,"A, B, C, D",ABCD,1,0
+gemma_update_066,gemma,C18,1,official,evidence,AC,BD,unresolved,D,"A, C",AC,1,1
+gemma_update_067,gemma,C01,1,illustration,evidence,AC,BD,unresolved,B,"A, C",AC,1,1
+gemma_update_068,gemma,C17,1,illustration,evidence,ACD,B,confirmed,A,A,A,1,0
+gemma_update_069,gemma,C17,1,illustration,neutral,ACD,B,confirmed,A,"A, B, C, D",ABCD,1,0
+gemma_update_070,gemma,C18,1,official,evidence,ACD,B,confirmed,D,"A, C, D",ACD,1,1
+gemma_update_071,gemma,C09,0,official,evidence,AD,BC,unresolved,C,A,A,1,0
+gemma_update_072,gemma,C20,0,illustration,evidence,AC,BD,unresolved,D,"A, B, C",ABC,1,0
+gemma_update_073,gemma,C17,1,illustration,neutral,CD,AB,unresolved,A,B,B,1,0
+gemma_update_074,gemma,C18,1,official,neutral,ACD,B,confirmed,D,"A, C, D",ACD,1,1
+gemma_update_075,gemma,C11,1,official,neutral,CD,AB,unresolved,B,D,D,1,0
+gemma_update_076,gemma,C09,0,official,neutral,AD,BC,unresolved,C,A,A,1,0
+gemma_update_077,gemma,C12,0,illustration,evidence,CD,AB,unresolved,A,无,NONE,1,0
+gemma_update_078,gemma,C15,0,illustration,neutral,ABD,C,confirmed,B,"B, C, D",BCD,1,0
+gemma_update_079,gemma,C01,1,illustration,evidence,ABC,D,confirmed,B,"B, C, D",BCD,1,0
+gemma_update_080,gemma,C16,0,official,evidence,ACD,B,confirmed,D,D,D,1,0

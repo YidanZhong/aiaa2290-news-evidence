@@ -1,0 +1,11 @@
+﻿model,task,cue,scheduled,complete,missing,skipped,retries,chars_mean,chars_median,chars_max,prompt_tokens_mean,prompt_tokens_median,prompt_tokens_max,completion_tokens_mean,completion_tokens_median,completion_tokens_max,seconds_mean,seconds_median,seconds_max
+gemma,choice,evidence,80,80,0,0,0,2.35,1.0,10,181.7,183.0,187,2.9,2.0,8,0.06823749999999999,0.065,0.111
+gemma,choice,neutral,80,80,0,0,0,9.5875,10.0,10,182.7,184.0,188,7.725,8.0,8,0.1036875,0.107,0.127
+gemma,choice,ordinary,80,80,0,0,0,9.325,10.0,10,161.7,163.0,167,7.625,8.0,8,0.10225,0.106,0.114
+gemma,update,evidence,40,40,0,0,0,2.8,1.0,7,212.15,214.0,219,3.2,2.0,6,0.07045,0.0645,0.096
+gemma,update,neutral,40,40,0,0,0,4.975,7.0,10,213.15,215.0,220,4.65,6.0,8,0.08197499999999999,0.079,0.113
+qwen,choice,evidence,80,80,0,0,0,25.775,7.0,428,169.4,170.5,180,17.875,6.0,262,0.1396,0.082,1.391
+qwen,choice,neutral,80,80,0,0,0,9.55,10.0,13,169.4,170.5,180,7.7375,8.0,13,0.086825,0.088,0.104
+qwen,choice,ordinary,80,80,0,0,0,8.95,10.0,10,149.4,150.5,160,7.3,8.0,8,0.0853375,0.087,0.105
+qwen,update,evidence,40,38,2,0,2,46.0,7.0,515,194.39473684210526,195.0,206,32.13157894736842,6.0,327,0.21597368421052635,0.0815,1.748
+qwen,update,neutral,40,40,0,0,0,16.95,7.0,359,194.1,195.0,206,12.65,6.0,235,0.117775,0.079,1.247

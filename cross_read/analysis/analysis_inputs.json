@@ -1,0 +1,10 @@
+{
+  "ratings\\visual_final\\adjudicated.csv": "a57ec12f0209d15f2c33703e1605a002d3c1ff902d483bff1665c00176cb7ca7",
+  "ratings\\cross_final\\adjudicated.csv": "b0cdff7d95b9f052bddac0f4aa134e8c91ff04773cd0f4eea2a8721935790d3a",
+  "cross_read\\paired.py": "f7e3973d6f41161e3a3508d241227209eda5e246b93c280af19bb45af6ccdb0f",
+  "cross_read\\private\\key.csv": "104fe5f2f0f8b0009fd896135282c058e896c5d33e46f62d5555acfd7e982aa0",
+  "cross_read\\lock\\manifest.json": "d48f6b8f08003722e57d68219cc382d09ddb2921b76552d333d946cea68bbf75",
+  "visual\\score.py": "bb358c24d366d43e344c0d837577beb054cf5af1367259a812414134a7c2dc13",
+  "cross_read\\actual\\gemma.jsonl": "f27ac0ffa8dbc2663e02822016fb641fdea74ae047336410bb15f469834d2d9d",
+  "cross_read\\actual\\qwen.jsonl": "82ff01226bcd6c2f0b430aa95cf14380eb79221a03f7fc3deebfa4bee9ef8574"
+}

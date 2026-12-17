@@ -1,0 +1,10 @@
+﻿study,model,metric,pairing,n_scenes,n_pairs,neutral,evidence,delta_pp,low_pp,high_pp,positive,zero,negative,degenerate
+visual,qwen,joint,complete,19,38,0.0,0.0,0.0,0.0,0.0,0,19,0,1
+visual,qwen,time_relaxed,complete,19,38,0.9473684210526315,0.9736842105263158,2.6315789473684212,-5.2631578947368425,10.526315789473685,2,16,1,0
+visual,qwen,A,complete,19,38,0.02631578947368421,0.0,-2.6315789473684212,-7.894736842105263,0.0,0,18,1,0
+visual,gemma,joint,complete,20,40,1.0,1.0,0.0,0.0,0.0,0,20,0,1
+visual,gemma,time_relaxed,complete,20,40,1.0,1.0,0.0,0.0,0.0,0,20,0,1
+visual,gemma,A,complete,20,40,0.0,0.0,0.0,0.0,0.0,0,20,0,1
+visual,fixed_mean,joint,complete,19,38,0.5,0.5,0.0,0.0,0.0,0,19,0,1
+visual,fixed_mean,time_relaxed,complete,19,38,0.9736842105263158,0.9868421052631579,1.3157894736842106,-2.6315789473684212,5.2631578947368425,2,16,1,0
+visual,fixed_mean,A,complete,19,38,0.013157894736842105,0.0,-1.3157894736842106,-3.9473684210526314,0.0,0,18,1,0

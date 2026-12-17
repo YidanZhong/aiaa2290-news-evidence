@@ -1,0 +1,7 @@
+﻿model,cue,scheduled,complete,missing,skipped,retries,chars_mean,chars_median,chars_max,prompt_tokens_mean,prompt_tokens_median,prompt_tokens_max,completion_tokens_mean,completion_tokens_median,completion_tokens_max,seconds_mean,seconds_median,seconds_max,too_long,too_long_rate
+gemma,evidence,80,80,0,0,0,66.95,67.0,99,123.45,124.0,127,54.4625,55.0,73,0.45181250000000006,0.452,0.607,57,0.7125
+gemma,neutral,80,80,0,0,0,51.1375,52.0,65,124.45,125.0,128,44.5625,45.0,57,0.3764875,0.376,0.479,15,0.1875
+gemma,ordinary,80,80,0,0,0,52.75,53.5,72,103.45,104.0,107,45.875,47.0,60,0.3938125,0.391,0.883,14,0.175
+qwen,evidence,80,80,0,0,0,45.675,45.0,67,112.95,113.0,118,36.1125,36.0,53,0.21927500000000003,0.2195,0.301,4,0.05
+qwen,neutral,80,80,0,0,0,39.475,38.0,56,113.95,114.0,119,31.7125,31.0,51,0.197675,0.193,0.328,0,0.0
+qwen,ordinary,80,80,0,0,0,43.5125,43.0,72,92.95,93.0,98,35.2,33.0,62,0.21484999999999999,0.204,0.354,7,0.0875

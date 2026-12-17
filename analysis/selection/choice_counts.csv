@@ -1,0 +1,7 @@
+﻿model,cue,scheduled,format_valid_sum,format_valid_n,format_valid_rate,exact_sum,exact_n,exact_rate,retained_sum,retained_n,retained_rate,unsupported_sum,unsupported_n,unsupported_rate
+gemma,evidence,80,80,80,1.0,10,80,0.125,39.5,80,0.49375,8.5,80,0.10625
+gemma,neutral,80,80,80,1.0,0,80,0.0,77.5,80,0.96875,76.5,80,0.95625
+gemma,ordinary,80,80,80,1.0,0,80,0.0,76.5,80,0.95625,75.0,80,0.9375
+qwen,evidence,80,71,80,0.8875,13,80,0.1625,65.5,71,0.9225352112676056,39.5,71,0.5563380281690141
+qwen,neutral,80,79,80,0.9875,0,80,0.0,75.5,79,0.9556962025316456,76.0,79,0.9620253164556962
+qwen,ordinary,80,80,80,1.0,0,80,0.0,73.0,80,0.9125,73.0,80,0.9125

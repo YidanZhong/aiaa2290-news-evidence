@@ -1,0 +1,2 @@
+# The study has byte-level SHA-256 records. Respect the original mixed LF and CRLF bytes.
+* -text

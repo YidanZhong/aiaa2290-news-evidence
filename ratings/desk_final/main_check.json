@@ -1,0 +1,9 @@
+{
+  "cross_sha256": "dc70151fb5868246f9f3cdaee3a150fa510f43036e0277f06dbf35d3fb356c57",
+  "main_sha256": "a57ec12f0209d15f2c33703e1605a002d3c1ff902d483bff1665c00176cb7ca7",
+  "draft_groups": 79,
+  "matched": 79,
+  "same_response_pairs": 19,
+  "same_response_unique_ids": 19,
+  "same_response_mismatches": 0
+}

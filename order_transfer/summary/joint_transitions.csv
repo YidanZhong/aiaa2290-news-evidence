@@ -1,0 +1,5 @@
+﻿model,cue,complete_pairs,both_success,only_fact_first,only_simulation_first,both_failed
+qwen,neutral,39,0,0,0,39
+qwen,evidence,39,0,0,0,39
+gemma,neutral,40,39,1,0,0
+gemma,evidence,40,36,4,0,0

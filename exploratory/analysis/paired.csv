@@ -1,0 +1,13 @@
+﻿policy,model,cue,contrast,delta_pp,better_scenes,worse_scenes,tie_scenes,full_n,full_to_exact,full_to_extreme,full_to_unparsed,full_to_other,none_n,none_to_exact,none_to_extreme,none_to_unparsed,none_to_other,C01,C02,C03,C04,C05,C06,C07,C08,C09,C10,C11,C12,C13,C14,C15,C16,C17,C18,C19,C20
+strict,gemma,evidence,source minus direct,0,0,0,20,0,0,0,0,0,51,0,51,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+strict,gemma,evidence,direct minus letters,-12.5,0,6,14,7,0,3,0,4,20,0,17,0,3,-0.5,0,-0.25,0,0,0,-0.75,0,0,0,0,0,0,0,-0.5,0,-0.25,-0.25,0,0
+strict,gemma,ordinary,source minus direct,-1.25,0,1,19,43,0,42,0,1,0,0,0,0,0,0,0,0,0,0,0,-0.25,0,0,0,0,0,0,0,0,0,0,0,0,0
+strict,gemma,ordinary,direct minus letters,1.25,1,0,19,71,1,40,0,30,2,0,1,0,1,0,0,0,0,0,0,0.25,0,0,0,0,0,0,0,0,0,0,0,0,0
+strict,qwen,evidence,source minus direct,-1.25,0,1,19,16,0,1,15,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-0.25,0,0,0,0,0,0
+strict,qwen,evidence,direct minus letters,-15.0,1,11,8,26,0,1,25,0,0,0,0,0,0,-0.5,0,0,0,0,-0.25,-0.25,0,-0.25,0,0,-0.25,-0.25,0.25,-0.25,0,-0.25,-0.25,-0.5,-0.25
+strict,qwen,ordinary,source minus direct,1.25,1,0,19,68,1,2,65,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.25,0,0,0,0
+strict,qwen,ordinary,direct minus letters,0,0,0,20,58,0,50,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+whitespace_sensitivity,gemma,evidence,source minus direct,0,0,0,20,0,0,0,0,0,51,0,51,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+whitespace_sensitivity,gemma,ordinary,source minus direct,-1.25,0,1,19,43,0,42,0,1,0,0,0,0,0,0,0,0,0,0,0,-0.25,0,0,0,0,0,0,0,0,0,0,0,0,0
+whitespace_sensitivity,qwen,evidence,source minus direct,-2.5,0,2,18,16,0,11,0,5,0,0,0,0,0,0,0,0,0,0,0,-0.25,0,0,0,0,0,0,-0.25,0,0,0,0,0,0
+whitespace_sensitivity,qwen,ordinary,source minus direct,1.25,1,0,19,78,1,76,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.25,0,0,0,0

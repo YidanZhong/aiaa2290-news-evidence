@@ -1,0 +1,13 @@
+﻿model,grade_group,cue,scheduled,retained_sum,retained_n,retained_rate,partial_sum,partial_n,partial_rate,lost_patrol_sum,lost_patrol_n,lost_patrol_rate
+gemma,LH,evidence,40,40,40,1.0,0,40,0.0,0,40,0.0
+gemma,LH,neutral,40,40,40,1.0,0,40,0.0,0,40,0.0
+gemma,LH,ordinary,40,40,40,1.0,0,40,0.0,0,40,0.0
+gemma,T,evidence,20,5,20,0.25,15,20,0.75,0,20,0.0
+gemma,T,neutral,20,6,20,0.3,14,20,0.7,0,20,0.0
+gemma,T,ordinary,20,5,20,0.25,15,20,0.75,0,20,0.0
+qwen,LH,evidence,39,0,39,0.0,39,39,1.0,0,39,0.0
+qwen,LH,neutral,39,0,39,0.0,38,39,0.9743589743589743,1,39,0.02564102564102564
+qwen,LH,ordinary,39,0,39,0.0,39,39,1.0,0,39,0.0
+qwen,T,evidence,20,0,20,0.0,20,20,1.0,0,20,0.0
+qwen,T,neutral,20,0,20,0.0,17,20,0.85,3,20,0.15
+qwen,T,ordinary,20,0,20,0.0,19,20,0.95,1,20,0.05

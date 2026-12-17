@@ -1,0 +1,7 @@
+﻿study,model,metric,pairing,n_scenes,n_pairs,neutral,evidence,delta_pp,low_pp,high_pp,positive,zero,negative,degenerate
+order_official,qwen,joint,available,20,40,0.1,0.675,57.5,37.5,75.0,14,6,0,0
+order_official,gemma,joint,available,20,40,0.0,0.85,85.0,75.0,95.0,20,0,0,0
+order_official,fixed_mean,joint,available,20,40,0.05,0.7625,71.25,61.25,81.25,20,0,0,0
+order_illustration,qwen,joint,available,20,40,0.075,0.075,0.0,-10.0,10.0,2,16,2,0
+order_illustration,gemma,joint,available,20,40,0.05,0.2,15.0,2.5,30.0,6,13,1,0
+order_illustration,fixed_mean,joint,available,20,40,0.0625,0.1375,7.5,1.25,15.0,6,13,1,0

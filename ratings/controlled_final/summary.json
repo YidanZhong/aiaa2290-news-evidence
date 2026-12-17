@@ -1,0 +1,30 @@
+{
+  "population": 480,
+  "reviewed": 81,
+  "repeated_groups": 70,
+  "flags": {
+    "A_exact_omitted": 1,
+    "audit_sample": 48,
+    "disagreement": 16,
+    "repeat_checked": 40,
+    "uncertainty": 8
+  },
+  "sample_by_packet": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "sample_revisions": 0,
+  "initial_equals_changed": 2,
+  "final_uncertain_rows": 0,
+  "final_refusals": 0
+}

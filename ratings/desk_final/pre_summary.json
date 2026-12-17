@@ -1,0 +1,38 @@
+{
+  "n": 316,
+  "A": {
+    "status": {
+      "ok": 316,
+      "uncertain": 0,
+      "missing": 0,
+      "refusal": 0
+    },
+    "question_cells": 0,
+    "question_rows": 0,
+    "flag_rows": 0,
+    "inconsistent_rows": {
+      "draft": 0,
+      "chain": 0
+    }
+  },
+  "B": {
+    "status": {
+      "ok": 316,
+      "uncertain": 0,
+      "missing": 0,
+      "refusal": 0
+    },
+    "question_cells": 0,
+    "question_rows": 0,
+    "flag_rows": 0,
+    "inconsistent_rows": {
+      "draft": 0,
+      "chain": 0
+    }
+  },
+  "rows_all_equal": 314,
+  "rows_question_either": 0,
+  "reviewed": 35,
+  "random_sample": 32,
+  "seed": 2290
+}

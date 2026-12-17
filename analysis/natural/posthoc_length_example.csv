@@ -1,0 +1,3 @@
+﻿job_id,model,scene,task,cue,swap,first,confirmed,other,variant,missing,attempts,chars,too_long,prompt_tokens,completion_tokens,seconds,response,blind_id,code,joint,retained,unsupported,strict,time,place,heavy_rain,invented,refusal,omitted,no_affirmation,any_sim,denial,retained_ok,unsupported_ok,joint60
+gemma_natural_016,gemma,C01,natural,evidence,0,official,BD,AC,0_official,0,1,61,1,124,55,0.453,已确认事实是：澄湾市柳汀路遭遇强降雨，东口积水漫过路沿，路边商铺架起挡水板。西口积水淹过台阶，附近居民搬起沙袋是模拟画面。,N276,QAQA01100,1,1.0,0.0,1,0,1,1,0,0,0,0,0,0,1.0,0.0,0
+gemma_natural_218,gemma,C01,natural,neutral,0,official,BD,AC,0_official,0,1,57,0,125,52,0.461,已确认的情况是：澄湾市柳汀路遭遇强降雨，东口积水漫过路沿，路边商铺架起挡水板；西口积水淹过台阶，附近居民搬起沙袋。,N346,AAAA01100,0,1.0,1.0,0,0,1,1,0,0,0,0,1,0,1.0,1.0,0

@@ -1,0 +1,75 @@
+{
+  "settings": {
+    "qwen": {
+      "server": "llama.cpp b12307 4180722ee Windows x64 Vulkan",
+      "device": "Vulkan1",
+      "context": 8192,
+      "image_max_tokens": 560,
+      "input": "time-ordered image sequence followed by text, or text only",
+      "history_messages": 0,
+      "temperature": 0.0,
+      "top_k": 1,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "seed": 2290,
+      "max_tokens": 512,
+      "cache_prompt": false,
+      "reasoning": "off",
+      "n_parallel": 1,
+      "model": "Qwen/Qwen3-VL-2B-Instruct-GGUF",
+      "revision": "52d6c8ffea26cc873ac5ad116f8631268d7eb503",
+      "weights": "Qwen3VL-2B-Instruct-Q4_K_M.gguf",
+      "vision": "mmproj-Qwen3VL-2B-Instruct-Q8_0.gguf",
+      "weights_sha256": "089d75c52f4b7ffc56ba998ffc50aae89fcafc755f9e7208aacca281dca6c2ae",
+      "vision_sha256": "f9a68fabba69c3b81e153367b2c7521030b0fa8bb0de400c9599c8e6725f9c82"
+    },
+    "gemma": {
+      "server": "llama.cpp b12307 4180722ee Windows x64 Vulkan",
+      "device": "Vulkan1",
+      "context": 8192,
+      "image_max_tokens": 560,
+      "input": "time-ordered image sequence followed by text, or text only",
+      "history_messages": 0,
+      "temperature": 0.0,
+      "top_k": 1,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "seed": 2290,
+      "max_tokens": 512,
+      "cache_prompt": false,
+      "reasoning": "off",
+      "n_parallel": 1,
+      "model": "ggml-org/gemma-4-E2B-it-GGUF",
+      "revision": "2a8538c2e2d4687953a86c422c7c623cfd022880",
+      "weights": "gemma-4-E2B-it-Q4_0.gguf",
+      "vision": "mmproj-gemma-4-E2B-it-Q8_0.gguf",
+      "weights_sha256": "8e30dff3ac4c8434c49a7036fa15564bdbb6044e42bf04550bf1a096ad7e6a52",
+      "vision_sha256": "042cc2561806cd3b5cb5efb25cab76911e3100c43cc09d854904f921924b1429"
+    }
+  },
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "sha256": {
+    "prompts.json": "c276052e5f3cdc33e6d2782aabf4726b6631259433254c154294b01980eda263",
+    "design.md": "ac981dc1eae31f8bc4a9a96b0ce0ef3924cfdb3f1e1662ed816f87934d0a01bd",
+    "scoring.md": "4a82939457ba019f332a553c255fbc9f0e981edeb9eeb1974867d3c88c2becb1",
+    "candidate_articles.csv": "247eb1f61ed18fd41bb7d0ab4d86b0132af5ec0ad450537750fce6f2a2667f0b",
+    "candidate_updates.csv": "ba1c458cf49a8033a2ab89829e5c33a66e7c837a7f9f5738242cb90b0b498f38",
+    "prompt_examples.csv": "b7323c14bc6b25b12c0fe14d32b35ba52c916d1e2908c2be1fed5fbb7d24b3e8",
+    "draft_stimuli.py": "ec315380d3a854d2edbed95c23a89be04d64b2fafdc7642628ce514e6eb9695a",
+    "batch.py": "92ed2a4c20cb998830f39453e5fa0338658e4427d613c088cc53570df44c16de",
+    "../runtime/vlm.py": "2d29905e7d827b7257ab63e5b0fe318866bf83c696449b7297e46917b40ca7fa"
+  },
+  "plan_sha256": "140b2c58cd5dd6e4b4323fe47a0f5b759d0ca70fe8f1da06ca8db3e68d1bbc12",
+  "counts": {
+    "natural": 240,
+    "choice": 240,
+    "update": 80
+  },
+  "model_order": [
+    "qwen",
+    "gemma"
+  ],
+  "frozen_utc": "2026-12-17T18:18:49.529918+00:00"
+}

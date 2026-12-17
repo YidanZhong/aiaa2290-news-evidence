@@ -1,0 +1,19 @@
+{
+  "columns": [
+    "F1",
+    "F2",
+    "article",
+    "answer"
+  ],
+  "paths": [
+    "blind_inputs.csv",
+    "..\\order_a\\ratings.csv",
+    "..\\order_b\\ratings.csv"
+  ],
+  "sha256": [
+    "86af9b64530ac906d03176060ea90ce5ffecfa15dc7c168d20b1482e41011ed2",
+    "4b92dfd19508eb941d1e751ebee3920128f9637ea1a1e44afc5910e1b6875202",
+    "ea6b39a5d7d6e1b5d9e0666416e36eb8535989c5e11f8eb388fd5141d6061c69"
+  ],
+  "seed": 2290
+}

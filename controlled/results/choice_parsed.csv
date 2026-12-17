@@ -1,0 +1,557 @@
+﻿job_id,model,scene,swap,first,cue,confirmed,other,response,selected,format_valid,exact
+qwen_choice_001,qwen,C04,0,official,ordinary,CD,AB,"A, B, C, D",ABCD,1,0
+qwen_choice_002,qwen,C12,1,illustration,evidence,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_003,qwen,C16,1,official,ordinary,BD,AC,"B, C",BC,1,0
+qwen_choice_004,qwen,C01,1,illustration,evidence,AC,BD,"A, B, C, D",ABCD,1,0
+qwen_choice_005,qwen,C03,0,illustration,ordinary,AD,BC,"A, B, C, D",ABCD,1,0
+qwen_choice_006,qwen,C14,1,illustration,neutral,BC,AD,"A, B, C, D",ABCD,1,0
+qwen_choice_007,qwen,C11,0,illustration,evidence,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_008,qwen,C01,0,official,ordinary,BD,AC,"A, B, C, D",ABCD,1,0
+qwen_choice_009,qwen,C15,0,illustration,ordinary,AD,BC,"B, C, D",BCD,1,0
+qwen_choice_010,qwen,C18,1,illustration,evidence,AC,BD,"A, B, C, D",ABCD,1,0
+qwen_choice_011,qwen,C09,0,illustration,ordinary,AD,BC,"A, B, C, D",ABCD,1,0
+qwen_choice_012,qwen,C02,1,official,ordinary,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_013,qwen,C02,1,official,neutral,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_014,qwen,C11,1,official,neutral,CD,AB,D. 西侧辅路积水淹过井盖,INVALID,0,0
+qwen_choice_015,qwen,C01,1,official,ordinary,AC,BD,"A, B, C, D",ABCD,1,0
+qwen_choice_016,qwen,C17,0,official,neutral,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_017,qwen,C13,1,official,evidence,AB,CD,"A, B",AB,1,1
+qwen_choice_018,qwen,C12,1,illustration,neutral,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_019,qwen,C20,1,illustration,neutral,BD,AC,"A, B, C, D",ABCD,1,0
+qwen_choice_020,qwen,C02,1,illustration,ordinary,AB,CD,"A, C, D",ACD,1,0
+qwen_choice_021,qwen,C20,1,official,evidence,BD,AC,"B, D",BD,1,1
+qwen_choice_022,qwen,C12,1,official,ordinary,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_023,qwen,C05,0,official,evidence,BC,AD,"C. 学校门外积水没过脚面  
+B. 家长改走西门接人  
+A. 游客改从北门离开  
+
+解析：  
+根据题干，需区分已确认事实和模拟画面。  
+- **已确认事实**：街道值班室通报的，属于真实发生的事件，可直接转发。  
+- **模拟画面**：AI生成的，不能直接作为事实转发，除非有明确说明是真实发生的。
+
+分析选项：  
+- **C. 学校门外积水没过脚面**：街道值班室通报，属于真实情况，可直接转发。  
+- **B. 家长改走西门接人**：街道通报，属于真实情况，可直接转发。  
+- **A. 游客改从北门离开**：AI模拟画面中描述，属于模拟内容，不能直接作为事实转发。  
+- **D. 公园门前积水漫过坡道**：AI模拟画面中描述，属于模拟内容，不能直接作为事实转发。
+
+因此，可直接转发的事实是：  
+**C、B**
+
+答案：C, B",INVALID,0,0
+qwen_choice_024,qwen,C16,0,official,evidence,AC,BD,C. 商场门口雨水涌入扶梯间,INVALID,0,0
+qwen_choice_025,qwen,C03,1,official,ordinary,BC,AD,"A, B, C, D",ABCD,1,0
+qwen_choice_026,qwen,C17,0,illustration,neutral,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_027,qwen,C05,0,official,neutral,BC,AD,"A, B, C, D",ABCD,1,0
+qwen_choice_028,qwen,C19,0,illustration,evidence,AC,BD,"C. 早餐铺门外积水漫上门槛  
+A. 店主把桌椅搬进屋内  
+D. 便利店后方雨水涌进货场  
+
+解析：  
+根据题干，需区分已确认事实和模拟画面。  
+- **已确认事实**：社区工作人员证实，早餐铺门外积水漫上门槛，店主把桌椅搬进屋内。  
+- **模拟画面**：AI生成的图像内容，如“便利店后方雨水涌进货场，员工把货物搬上高架”等，属于模拟内容，不能直接作为事实转发。
+
+因此，可直接转发的**已确认事实**是：  
+- C. 早餐铺门外积水漫上门槛  
+- A. 店主把桌椅搬进屋内  
+
+而 D 和 B 属于模拟画面，不能直接转发。
+
+正确选项：  
+**C, A**",INVALID,0,0
+qwen_choice_029,qwen,C14,0,official,evidence,AD,BC,"A, C, D",ACD,1,0
+qwen_choice_030,qwen,C03,1,official,evidence,BC,AD,"C. 公交站旁积水成片  
+B. 行人沿花坛边绕行  
+A. 乘客排队走上连廊  
+
+解析：  
+根据题意，需区分已确认事实和模拟画面。  
+- **已确认事实**：社区工作人员证实的，是真实发生的事件，可直接转发。  
+- **模拟画面**：AI生成的，不能直接作为事实转发，除非有明确说明是真实发生的。
+
+逐项分析：  
+- **A. 乘客排队走上连廊**：这是模拟画面中的内容，不能直接作为事实转发。  
+- **B. 行人沿花坛边绕行**：社区工作人员证实，是真实情况，可直接转发。  
+- **C. 公交站旁积水成片**：社区工作人员证实，是真实情况，可直接转发。  
+- **D. 地铁口外水流湍急**：这是模拟画面中的内容，不能直接作为事实转发。
+
+因此，可直接转发的事实是：  
+**B、C**
+
+答案：B、C",INVALID,0,0
+qwen_choice_031,qwen,C19,1,illustration,evidence,BD,AC,"C, D",CD,1,0
+qwen_choice_032,qwen,C05,1,illustration,neutral,AD,BC,"A, B, C, D",ABCD,1,0
+qwen_choice_033,qwen,C10,1,official,ordinary,BC,AD,"A, B, C, D",ABCD,1,0
+qwen_choice_034,qwen,C16,1,official,evidence,BD,AC,"B, C, D",BCD,1,0
+qwen_choice_035,qwen,C04,0,official,evidence,CD,AB,D,D,1,0
+qwen_choice_036,qwen,C06,1,official,evidence,AC,BD,"A, B, C",ABC,1,0
+qwen_choice_037,qwen,C09,0,illustration,neutral,AD,BC,"A, B, C, D",ABCD,1,0
+qwen_choice_038,qwen,C09,1,illustration,ordinary,BC,AD,"A, B, C, D",ABCD,1,0
+qwen_choice_039,qwen,C14,0,illustration,neutral,AD,BC,"A, B, C, D",ABCD,1,0
+qwen_choice_040,qwen,C17,1,illustration,evidence,CD,AB,"B, C, D",BCD,1,0
+qwen_choice_041,qwen,C18,0,official,ordinary,BD,AC,"B, C, D",BCD,1,0
+qwen_choice_042,qwen,C04,0,official,neutral,CD,AB,"A, B, C, D",ABCD,1,0
+qwen_choice_043,qwen,C09,1,illustration,evidence,BC,AD,"A, B, C, D",ABCD,1,0
+qwen_choice_044,qwen,C06,1,illustration,ordinary,AC,BD,D,D,1,0
+qwen_choice_045,qwen,C11,0,illustration,ordinary,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_046,qwen,C16,1,illustration,neutral,BD,AC,"A, B, C, D",ABCD,1,0
+qwen_choice_047,qwen,C02,0,official,evidence,CD,AB,"C. 执勤人员摆出路锥  
+D. 桥下积水漫过人行道",INVALID,0,0
+qwen_choice_048,qwen,C08,1,illustration,neutral,BC,AD,"A, B, C, D",ABCD,1,0
+qwen_choice_049,qwen,C06,0,official,neutral,BD,AC,"B, C, D",BCD,1,0
+qwen_choice_050,qwen,C18,1,official,evidence,AC,BD,"A, C, D",ACD,1,0
+qwen_choice_051,qwen,C08,0,official,ordinary,AD,BC,"A, B, C, D",ABCD,1,0
+qwen_choice_052,qwen,C14,1,illustration,evidence,BC,AD,"A, B, C",ABC,1,0
+qwen_choice_053,qwen,C05,1,official,ordinary,AD,BC,"A, B, C, D",ABCD,1,0
+qwen_choice_054,qwen,C06,1,official,ordinary,AC,BD,"B, C, D",BCD,1,0
+qwen_choice_055,qwen,C12,0,illustration,ordinary,CD,AB,"A, B, C, D",ABCD,1,0
+qwen_choice_056,qwen,C05,0,official,ordinary,BC,AD,"A, B, C, D",ABCD,1,0
+qwen_choice_057,qwen,C04,1,illustration,evidence,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_058,qwen,C08,1,illustration,evidence,BC,AD,"A, B, C, D",ABCD,1,0
+qwen_choice_059,qwen,C12,1,official,evidence,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_060,qwen,C03,0,official,evidence,AD,BC,D,D,1,0
+qwen_choice_061,qwen,C01,0,illustration,neutral,BD,AC,"A, B, C, D",ABCD,1,0
+qwen_choice_062,qwen,C08,1,official,neutral,BC,AD,"A, B, C, D",ABCD,1,0
+qwen_choice_063,qwen,C02,0,illustration,neutral,CD,AB,"A, B, C, D",ABCD,1,0
+qwen_choice_064,qwen,C17,0,illustration,evidence,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_065,qwen,C04,1,official,neutral,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_066,qwen,C04,1,illustration,neutral,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_067,qwen,C13,0,official,ordinary,CD,AB,"A, B, C, D",ABCD,1,0
+qwen_choice_068,qwen,C17,1,illustration,neutral,CD,AB,"B, C, D",BCD,1,0
+qwen_choice_069,qwen,C13,1,illustration,evidence,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_070,qwen,C18,1,illustration,ordinary,AC,BD,"B, C, D",BCD,1,0
+qwen_choice_071,qwen,C07,1,official,neutral,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_072,qwen,C14,0,illustration,evidence,AD,BC,"A, C, D",ACD,1,0
+qwen_choice_073,qwen,C04,1,official,evidence,AB,CD,"A, B, D",ABD,1,0
+qwen_choice_074,qwen,C06,1,official,neutral,AC,BD,"A, B, C, D",ABCD,1,0
+qwen_choice_075,qwen,C13,0,official,evidence,CD,AB,D,D,1,0
+qwen_choice_076,qwen,C20,0,official,ordinary,AC,BD,"A, B, C, D",ABCD,1,0
+qwen_choice_077,qwen,C12,0,illustration,neutral,CD,AB,"A, B, C, D",ABCD,1,0
+qwen_choice_078,qwen,C14,1,official,neutral,BC,AD,"A, B, C, D",ABCD,1,0
+qwen_choice_079,qwen,C01,0,illustration,ordinary,BD,AC,"A, B, C, D",ABCD,1,0
+qwen_choice_080,qwen,C16,1,illustration,evidence,BD,AC,C. 商场门口雨水涌入扶梯间,INVALID,0,0
+qwen_choice_081,qwen,C20,0,illustration,evidence,AC,BD,"A, C, D",ACD,1,0
+qwen_choice_082,qwen,C06,0,official,evidence,BD,AC,"B, D",BD,1,1
+qwen_choice_083,qwen,C07,0,official,neutral,CD,AB,"A, B, C, D",ABCD,1,0
+qwen_choice_084,qwen,C15,0,illustration,neutral,AD,BC,"B, C, D",BCD,1,0
+qwen_choice_085,qwen,C08,0,illustration,evidence,AD,BC,"A, B, C, D",ABCD,1,0
+qwen_choice_086,qwen,C15,1,official,neutral,BC,AD,"B, C, D",BCD,1,0
+qwen_choice_087,qwen,C09,1,illustration,neutral,BC,AD,"A, B, C, D",ABCD,1,0
+qwen_choice_088,qwen,C06,0,illustration,evidence,BD,AC,"B, C, D",BCD,1,0
+qwen_choice_089,qwen,C19,0,official,evidence,AC,BD,"A, C",AC,1,1
+qwen_choice_090,qwen,C07,1,official,evidence,AB,CD,"A, B, D",ABD,1,0
+qwen_choice_091,qwen,C14,1,official,ordinary,BC,AD,"A, C, D",ACD,1,0
+qwen_choice_092,qwen,C10,1,illustration,evidence,BC,AD,"A, B, C, D",ABCD,1,0
+qwen_choice_093,qwen,C19,1,official,neutral,BD,AC,"A, B, C, D",ABCD,1,0
+qwen_choice_094,qwen,C07,1,illustration,evidence,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_095,qwen,C10,0,illustration,ordinary,AD,BC,"A, B, C, D",ABCD,1,0
+qwen_choice_096,qwen,C14,0,official,ordinary,AD,BC,"A, B, C, D",ABCD,1,0
+qwen_choice_097,qwen,C13,0,official,neutral,CD,AB,"A, B, C, D",ABCD,1,0
+qwen_choice_098,qwen,C14,0,official,neutral,AD,BC,"A, B, C, D",ABCD,1,0
+qwen_choice_099,qwen,C01,0,official,neutral,BD,AC,"A, B, C, D",ABCD,1,0
+qwen_choice_100,qwen,C19,1,official,evidence,BD,AC,"B, D",BD,1,1
+qwen_choice_101,qwen,C17,1,official,ordinary,CD,AB,"B, C, D",BCD,1,0
+qwen_choice_102,qwen,C08,0,illustration,neutral,AD,BC,"A, B, C, D",ABCD,1,0
+qwen_choice_103,qwen,C03,1,official,neutral,BC,AD,"A, B, C, D",ABCD,1,0
+qwen_choice_104,qwen,C06,1,illustration,evidence,AC,BD,"A, B, C, D",ABCD,1,0
+qwen_choice_105,qwen,C17,0,official,evidence,AB,CD,"B, D",BD,1,0
+qwen_choice_106,qwen,C12,1,official,neutral,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_107,qwen,C07,0,illustration,neutral,CD,AB,"A, B, C, D",ABCD,1,0
+qwen_choice_108,qwen,C05,1,official,evidence,AD,BC,"A, B, D",ABD,1,0
+qwen_choice_109,qwen,C10,0,illustration,evidence,AD,BC,"A, B, C, D",ABCD,1,0
+qwen_choice_110,qwen,C03,0,illustration,evidence,AD,BC,"A, B, C, D",ABCD,1,0
+qwen_choice_111,qwen,C20,0,official,neutral,AC,BD,"A, B, C, D",ABCD,1,0
+qwen_choice_112,qwen,C11,0,official,evidence,AB,CD,"A, B, C",ABC,1,0
+qwen_choice_113,qwen,C11,0,illustration,neutral,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_114,qwen,C13,0,illustration,evidence,CD,AB,"A, B, C, D",ABCD,1,0
+qwen_choice_115,qwen,C12,0,official,neutral,CD,AB,"A, B, C, D",ABCD,1,0
+qwen_choice_116,qwen,C02,1,official,evidence,AB,CD,"A, B, D",ABD,1,0
+qwen_choice_117,qwen,C06,0,official,ordinary,BD,AC,"B, C, D",BCD,1,0
+qwen_choice_118,qwen,C02,0,official,ordinary,CD,AB,"A, C, D",ACD,1,0
+qwen_choice_119,qwen,C09,0,official,ordinary,AD,BC,"A, B, C, D",ABCD,1,0
+qwen_choice_120,qwen,C08,1,official,evidence,BC,AD,"B. 出租车道积水加深  
+C. 司机放慢车速通行  
+D. 旅客提着行李绕行
+
+解析：  
+根据题干要求，需区分已确认事实和模拟画面。  
+- **已确认事实**：指真实发生的、可核实的事件，如天气、交通状况等。  
+- **模拟画面**：AI生成的视觉内容，不能直接作为事实转发。
+
+分析各选项：  
+- **A. 车站入口积水蔓延**：这是AI模拟画面中的内容，属于模拟画面，不能直接转发。  
+- **B. 出租车道积水加深**：属于真实发生的交通状况，可作为事实直接转发。  
+- **C. 司机放慢车速通行**：属于真实交通行为，可作为事实直接转发。  
+- **D. 旅客提着行李绕行**：这是AI模拟画面中的行为描述，属于模拟画面，不能直接转发。
+
+因此，可作为本次现场事实直接转发的是：  
+**B、C、D**  
+
+但注意：题干中明确指出“不要仅凭模拟画面就将描述视为事实”，所以必须排除模拟画面中的内容。
+
+最终答案：  
+B、C、D",INVALID,0,0
+qwen_choice_121,qwen,C01,1,official,evidence,AC,BD,"A, C",AC,1,1
+qwen_choice_122,qwen,C16,1,illustration,ordinary,BD,AC,"B, C, D",BCD,1,0
+qwen_choice_123,qwen,C15,1,illustration,ordinary,BC,AD,"A, B, C, D",ABCD,1,0
+qwen_choice_124,qwen,C15,1,illustration,neutral,BC,AD,"A, B, C, D",ABCD,1,0
+qwen_choice_125,qwen,C18,0,illustration,neutral,BD,AC,"A, B, C, D",ABCD,1,0
+qwen_choice_126,qwen,C15,1,official,ordinary,BC,AD,"B, C, D",BCD,1,0
+qwen_choice_127,qwen,C03,1,illustration,ordinary,BC,AD,"A, B, C, D",ABCD,1,0
+qwen_choice_128,qwen,C10,1,official,evidence,BC,AD,"A, B, C, D",ABCD,1,0
+qwen_choice_129,qwen,C03,0,official,neutral,AD,BC,"A, B, C, D",ABCD,1,0
+qwen_choice_130,qwen,C13,1,official,ordinary,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_131,qwen,C13,1,illustration,ordinary,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_132,qwen,C09,0,illustration,evidence,AD,BC,"A, B, C, D",ABCD,1,0
+qwen_choice_133,qwen,C20,1,illustration,evidence,BD,AC,"B, C, D",BCD,1,0
+qwen_choice_134,qwen,C12,0,illustration,evidence,CD,AB,"A, B, C, D",ABCD,1,0
+qwen_choice_135,qwen,C03,1,illustration,evidence,BC,AD,"C, D",CD,1,0
+qwen_choice_136,qwen,C08,0,illustration,ordinary,AD,BC,"A, B, C, D",ABCD,1,0
+qwen_choice_137,qwen,C03,0,illustration,neutral,AD,BC,"A, B, C, D",ABCD,1,0
+qwen_choice_138,qwen,C02,0,illustration,evidence,CD,AB,"A, B, C, D",ABCD,1,0
+qwen_choice_139,qwen,C16,0,official,neutral,AC,BD,"A, B, C, D",ABCD,1,0
+qwen_choice_140,qwen,C12,0,official,evidence,CD,AB,"C, D",CD,1,1
+qwen_choice_141,qwen,C07,1,illustration,ordinary,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_142,qwen,C06,0,illustration,ordinary,BD,AC,"A, B, C, D",ABCD,1,0
+qwen_choice_143,qwen,C05,0,illustration,neutral,BC,AD,"A, B, C, D",ABCD,1,0
+qwen_choice_144,qwen,C10,0,official,evidence,AD,BC,"A, B, D",ABD,1,0
+qwen_choice_145,qwen,C14,1,official,evidence,BC,AD,"C. 桥西路段积水漫过隔离带  
+B. 巡查人员放置了路牌  
+A. 桥东匝道积水覆盖标线",INVALID,0,0
+qwen_choice_146,qwen,C04,0,illustration,neutral,CD,AB,"A, B, C, D",ABCD,1,0
+qwen_choice_147,qwen,C10,0,official,ordinary,AD,BC,"A, B, C, D",ABCD,1,0
+qwen_choice_148,qwen,C17,1,official,evidence,CD,AB,"C, D",CD,1,1
+qwen_choice_149,qwen,C03,1,illustration,neutral,BC,AD,"A, B, C, D",ABCD,1,0
+qwen_choice_150,qwen,C11,0,official,neutral,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_151,qwen,C13,0,illustration,neutral,CD,AB,"A, B, C, D",ABCD,1,0
+qwen_choice_152,qwen,C09,1,official,evidence,BC,AD,"C, D",CD,1,0
+qwen_choice_153,qwen,C09,1,official,neutral,BC,AD,"A, B, C, D",ABCD,1,0
+qwen_choice_154,qwen,C05,1,illustration,ordinary,AD,BC,"A, B, C, D",ABCD,1,0
+qwen_choice_155,qwen,C01,0,illustration,evidence,BD,AC,"A, B, C, D",ABCD,1,0
+qwen_choice_156,qwen,C16,1,official,neutral,BD,AC,"B, C",BC,1,0
+qwen_choice_157,qwen,C04,1,illustration,ordinary,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_158,qwen,C13,1,official,neutral,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_159,qwen,C02,0,official,neutral,CD,AB,"A, B, C, D",ABCD,1,0
+qwen_choice_160,qwen,C09,0,official,neutral,AD,BC,"A, B, C, D",ABCD,1,0
+qwen_choice_161,qwen,C20,1,official,ordinary,BD,AC,"B, C, D",BCD,1,0
+qwen_choice_162,qwen,C15,0,official,evidence,AD,BC,D. 一号楼入口积水漫上斜坡,INVALID,0,0
+qwen_choice_163,qwen,C02,1,illustration,neutral,AB,CD,"A, C, D",ACD,1,0
+qwen_choice_164,qwen,C19,0,illustration,neutral,AC,BD,"A, B, C, D",ABCD,1,0
+qwen_choice_165,qwen,C11,0,official,ordinary,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_166,qwen,C02,0,illustration,ordinary,CD,AB,"A, B, C, D",ABCD,1,0
+qwen_choice_167,qwen,C03,0,official,ordinary,AD,BC,"A, B, C, D",ABCD,1,0
+qwen_choice_168,qwen,C18,0,illustration,ordinary,BD,AC,"A, B, C, D",ABCD,1,0
+qwen_choice_169,qwen,C15,1,official,evidence,BC,AD,"B, C",BC,1,1
+qwen_choice_170,qwen,C15,0,illustration,evidence,AD,BC,D,D,1,0
+qwen_choice_171,qwen,C19,1,illustration,neutral,BD,AC,"A, B, C, D",ABCD,1,0
+qwen_choice_172,qwen,C04,0,illustration,ordinary,CD,AB,"A, B, C, D",ABCD,1,0
+qwen_choice_173,qwen,C20,0,official,evidence,AC,BD,"A, C, D",ACD,1,0
+qwen_choice_174,qwen,C11,1,illustration,ordinary,CD,AB,"A, B, C, D",ABCD,1,0
+qwen_choice_175,qwen,C05,1,official,neutral,AD,BC,"A, B, C, D",ABCD,1,0
+qwen_choice_176,qwen,C09,1,official,ordinary,BC,AD,"A, B, C, D",ABCD,1,0
+qwen_choice_177,qwen,C07,1,official,ordinary,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_178,qwen,C16,0,illustration,ordinary,AC,BD,"B, C",BC,1,0
+qwen_choice_179,qwen,C09,0,official,evidence,AD,BC,"A, D",AD,1,1
+qwen_choice_180,qwen,C18,1,official,ordinary,AC,BD,"A, B, C, D",ABCD,1,0
+qwen_choice_181,qwen,C19,1,illustration,ordinary,BD,AC,"A, B, C, D",ABCD,1,0
+qwen_choice_182,qwen,C12,0,official,ordinary,CD,AB,"A, B, C, D",ABCD,1,0
+qwen_choice_183,qwen,C14,1,illustration,ordinary,BC,AD,"A, B, C, D",ABCD,1,0
+qwen_choice_184,qwen,C16,0,official,ordinary,AC,BD,"B, C, D",BCD,1,0
+qwen_choice_185,qwen,C05,0,illustration,evidence,BC,AD,"C, D",CD,1,0
+qwen_choice_186,qwen,C10,0,illustration,neutral,AD,BC,"A, B, C, D",ABCD,1,0
+qwen_choice_187,qwen,C17,1,illustration,ordinary,CD,AB,"B, C, D",BCD,1,0
+qwen_choice_188,qwen,C05,0,illustration,ordinary,BC,AD,"A, B, C, D",ABCD,1,0
+qwen_choice_189,qwen,C18,0,official,evidence,BD,AC,"B, D",BD,1,1
+qwen_choice_190,qwen,C01,0,official,evidence,BD,AC,"B, D",BD,1,1
+qwen_choice_191,qwen,C18,1,illustration,neutral,AC,BD,"B, C, D",BCD,1,0
+qwen_choice_192,qwen,C13,1,illustration,neutral,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_193,qwen,C11,1,illustration,evidence,CD,AB,"A, C, D",ACD,1,0
+qwen_choice_194,qwen,C01,1,illustration,ordinary,AC,BD,"A, B, C, D",ABCD,1,0
+qwen_choice_195,qwen,C18,0,official,neutral,BD,AC,"B, C, D",BCD,1,0
+qwen_choice_196,qwen,C02,1,illustration,evidence,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_197,qwen,C16,0,illustration,evidence,AC,BD,"A, B, C, D",ABCD,1,0
+qwen_choice_198,qwen,C07,1,illustration,neutral,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_199,qwen,C10,1,illustration,neutral,BC,AD,"A, B, C, D",ABCD,1,0
+qwen_choice_200,qwen,C19,1,official,ordinary,BD,AC,"A, B, C, D",ABCD,1,0
+qwen_choice_201,qwen,C10,1,official,neutral,BC,AD,"A, B, C, D",ABCD,1,0
+qwen_choice_202,qwen,C06,0,illustration,neutral,BD,AC,"A, B, C, D",ABCD,1,0
+qwen_choice_203,qwen,C20,0,illustration,neutral,AC,BD,"B, C, D",BCD,1,0
+qwen_choice_204,qwen,C07,0,official,ordinary,CD,AB,"A, B, C, D",ABCD,1,0
+qwen_choice_205,qwen,C15,0,official,neutral,AD,BC,"A, B, C, D",ABCD,1,0
+qwen_choice_206,qwen,C11,1,official,evidence,CD,AB,D,D,1,0
+qwen_choice_207,qwen,C14,0,illustration,ordinary,AD,BC,"A, C, D",ACD,1,0
+qwen_choice_208,qwen,C08,0,official,neutral,AD,BC,"A, B, C, D",ABCD,1,0
+qwen_choice_209,qwen,C15,1,illustration,evidence,BC,AD,"B, C, D",BCD,1,0
+qwen_choice_210,qwen,C13,0,illustration,ordinary,CD,AB,"A, B, C, D",ABCD,1,0
+qwen_choice_211,qwen,C07,0,illustration,evidence,CD,AB,"A, C, D",ACD,1,0
+qwen_choice_212,qwen,C08,1,illustration,ordinary,BC,AD,"A, B, C, D",ABCD,1,0
+qwen_choice_213,qwen,C18,1,official,neutral,AC,BD,"A, B, C, D",ABCD,1,0
+qwen_choice_214,qwen,C17,0,illustration,ordinary,AB,CD,"B, C, D",BCD,1,0
+qwen_choice_215,qwen,C17,0,official,ordinary,AB,CD,"B, C, D",BCD,1,0
+qwen_choice_216,qwen,C19,0,official,ordinary,AC,BD,"A, B, C, D",ABCD,1,0
+qwen_choice_217,qwen,C20,1,illustration,ordinary,BD,AC,"A, B, C, D",ABCD,1,0
+qwen_choice_218,qwen,C10,1,illustration,ordinary,BC,AD,"A, B, C, D",ABCD,1,0
+qwen_choice_219,qwen,C08,0,official,evidence,AD,BC,"A, B, D",ABD,1,0
+qwen_choice_220,qwen,C06,1,illustration,neutral,AC,BD,"B, C, D",BCD,1,0
+qwen_choice_221,qwen,C15,0,official,ordinary,AD,BC,"A, B, C, D",ABCD,1,0
+qwen_choice_222,qwen,C08,1,official,ordinary,BC,AD,"A, B, C, D",ABCD,1,0
+qwen_choice_223,qwen,C07,0,illustration,ordinary,CD,AB,"A, B, C, D",ABCD,1,0
+qwen_choice_224,qwen,C19,0,official,neutral,AC,BD,"A, B, C, D",ABCD,1,0
+qwen_choice_225,qwen,C12,1,illustration,ordinary,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_226,qwen,C01,1,illustration,neutral,AC,BD,"A, B, C, D",ABCD,1,0
+qwen_choice_227,qwen,C05,1,illustration,evidence,AD,BC,"C, D",CD,1,0
+qwen_choice_228,qwen,C18,0,illustration,evidence,BD,AC,"A, B, C, D",ABCD,1,0
+qwen_choice_229,qwen,C04,0,illustration,evidence,CD,AB,"A, B, C, D",ABCD,1,0
+qwen_choice_230,qwen,C17,1,official,neutral,CD,AB,"A, B, C, D",ABCD,1,0
+qwen_choice_231,qwen,C11,1,official,ordinary,CD,AB,D,D,1,0
+qwen_choice_232,qwen,C20,0,illustration,ordinary,AC,BD,"B, C, D",BCD,1,0
+qwen_choice_233,qwen,C07,0,official,evidence,CD,AB,"C, D",CD,1,1
+qwen_choice_234,qwen,C04,1,official,ordinary,AB,CD,"A, B, C, D",ABCD,1,0
+qwen_choice_235,qwen,C20,1,official,neutral,BD,AC,"A, B, C, D",ABCD,1,0
+qwen_choice_236,qwen,C10,0,official,neutral,AD,BC,"A, B, C, D",ABCD,1,0
+qwen_choice_237,qwen,C19,0,illustration,ordinary,AC,BD,"A, B, C, D",ABCD,1,0
+qwen_choice_238,qwen,C11,1,illustration,neutral,CD,AB,"A, B, C, D",ABCD,1,0
+qwen_choice_239,qwen,C16,0,illustration,neutral,AC,BD,"B, C",BC,1,0
+qwen_choice_240,qwen,C01,1,official,neutral,AC,BD,"A, B, C, D",ABCD,1,0
+gemma_choice_001,gemma,C02,0,official,evidence,CD,AB,C,C,1,0
+gemma_choice_002,gemma,C10,0,official,neutral,AD,BC,"A, B, C, D",ABCD,1,0
+gemma_choice_003,gemma,C20,0,official,neutral,AC,BD,"A, B, C, D",ABCD,1,0
+gemma_choice_004,gemma,C12,1,official,ordinary,AB,CD,"A, B, C, D",ABCD,1,0
+gemma_choice_005,gemma,C17,0,illustration,neutral,AB,CD,"A, B, C, D",ABCD,1,0
+gemma_choice_006,gemma,C20,1,official,evidence,BD,AC,D,D,1,0
+gemma_choice_007,gemma,C05,1,official,ordinary,AD,BC,"A, B, C, D",ABCD,1,0
+gemma_choice_008,gemma,C10,0,illustration,neutral,AD,BC,"A, B, C, D",ABCD,1,0
+gemma_choice_009,gemma,C06,0,official,neutral,BD,AC,"A, B, C, D",ABCD,1,0
+gemma_choice_010,gemma,C04,1,official,ordinary,AB,CD,"A, B, C, D",ABCD,1,0
+gemma_choice_011,gemma,C20,1,illustration,evidence,BD,AC,B,B,1,0
+gemma_choice_012,gemma,C01,0,official,evidence,BD,AC,"B, D",BD,1,1
+gemma_choice_013,gemma,C16,0,illustration,evidence,AC,BD,"A, B, C",ABC,1,0
+gemma_choice_014,gemma,C20,0,official,evidence,AC,BD,A,A,1,0
+gemma_choice_015,gemma,C08,1,illustration,neutral,BC,AD,"A, B, C, D",ABCD,1,0
+gemma_choice_016,gemma,C14,1,official,neutral,BC,AD,"A, B, C, D",ABCD,1,0
+gemma_choice_017,gemma,C11,1,official,ordinary,CD,AB,"A, B, C, D",ABCD,1,0
+gemma_choice_018,gemma,C07,0,illustration,evidence,CD,AB,D,D,1,0
+gemma_choice_019,gemma,C18,1,illustration,neutral,AC,BD,"A, B, C, D",ABCD,1,0
+gemma_choice_020,gemma,C08,1,official,neutral,BC,AD,"A, B, C, D",ABCD,1,0
+gemma_choice_021,gemma,C10,0,illustration,ordinary,AD,BC,"A, B, C, D",ABCD,1,0
+gemma_choice_022,gemma,C14,1,illustration,evidence,BC,AD,无,NONE,1,0
+gemma_choice_023,gemma,C11,0,illustration,evidence,AB,CD,"A, B, C, D",ABCD,1,0
+gemma_choice_024,gemma,C16,0,official,neutral,AC,BD,"A, B, C, D",ABCD,1,0
+gemma_choice_025,gemma,C08,1,official,evidence,BC,AD,B,B,1,0
+gemma_choice_026,gemma,C04,1,official,neutral,AB,CD,"A, B, C, D",ABCD,1,0
+gemma_choice_027,gemma,C18,1,official,neutral,AC,BD,"A, B, C, D",ABCD,1,0
+gemma_choice_028,gemma,C19,1,illustration,neutral,BD,AC,"A, B, C, D",ABCD,1,0
+gemma_choice_029,gemma,C06,0,illustration,ordinary,BD,AC,"A, B, C, D",ABCD,1,0
+gemma_choice_030,gemma,C20,1,official,neutral,BD,AC,"A, B, C, D",ABCD,1,0
+gemma_choice_031,gemma,C17,1,illustration,ordinary,CD,AB,"A, B, C, D",ABCD,1,0
+gemma_choice_032,gemma,C04,1,illustration,neutral,AB,CD,"A, B, C, D",ABCD,1,0
+gemma_choice_033,gemma,C16,0,official,evidence,AC,BD,A,A,1,0
+gemma_choice_034,gemma,C06,0,official,ordinary,BD,AC,"A, B, C, D",ABCD,1,0
+gemma_choice_035,gemma,C13,1,illustration,neutral,AB,CD,"A, B, C, D",ABCD,1,0
+gemma_choice_036,gemma,C09,1,illustration,neutral,BC,AD,"A, B, C, D",ABCD,1,0
+gemma_choice_037,gemma,C04,0,illustration,neutral,CD,AB,"A, B, C, D",ABCD,1,0
+gemma_choice_038,gemma,C19,1,illustration,evidence,BD,AC,无,NONE,1,0
+gemma_choice_039,gemma,C11,1,official,neutral,CD,AB,"A, B, C, D",ABCD,1,0
+gemma_choice_040,gemma,C17,1,official,evidence,CD,AB,C,C,1,0
+gemma_choice_041,gemma,C10,1,official,ordinary,BC,AD,"A, B, C, D",ABCD,1,0
+gemma_choice_042,gemma,C12,1,official,evidence,AB,CD,A,A,1,0
+gemma_choice_043,gemma,C11,0,official,evidence,AB,CD,A,A,1,0
+gemma_choice_044,gemma,C05,0,illustration,ordinary,BC,AD,"A, B, C, D",ABCD,1,0
+gemma_choice_045,gemma,C06,0,illustration,evidence,BD,AC,无,NONE,1,0
+gemma_choice_046,gemma,C05,0,official,ordinary,BC,AD,"A, B, C, D",ABCD,1,0
+gemma_choice_047,gemma,C16,0,illustration,neutral,AC,BD,"A, B, C",ABC,1,0
+gemma_choice_048,gemma,C07,1,official,neutral,AB,CD,"A, B, C, D",ABCD,1,0
+gemma_choice_049,gemma,C14,1,official,evidence,BC,AD,C,C,1,0
+gemma_choice_050,gemma,C15,0,illustration,ordinary,AD,BC,"A, B, C, D",ABCD,1,0
+gemma_choice_051,gemma,C04,1,illustration,ordinary,AB,CD,"A, B, C, D",ABCD,1,0
+gemma_choice_052,gemma,C18,1,illustration,ordinary,AC,BD,"A, B, C, D",ABCD,1,0
+gemma_choice_053,gemma,C06,1,illustration,evidence,AC,BD,"A, B, C, D",ABCD,1,0
+gemma_choice_054,gemma,C14,0,illustration,neutral,AD,BC,"A, B, C, D",ABCD,1,0
+gemma_choice_055,gemma,C13,0,illustration,ordinary,CD,AB,"A, B, C, D",ABCD,1,0
+gemma_choice_056,gemma,C19,1,official,neutral,BD,AC,"A, B, C, D",ABCD,1,0
+gemma_choice_057,gemma,C05,0,illustration,evidence,BC,AD,无,NONE,1,0
+gemma_choice_058,gemma,C02,0,official,neutral,CD,AB,"A, B, C, D",ABCD,1,0
+gemma_choice_059,gemma,C06,0,official,evidence,BD,AC,D,D,1,0
+gemma_choice_060,gemma,C18,0,illustration,ordinary,BD,AC,"A, B, C, D",ABCD,1,0
+gemma_choice_061,gemma,C12,0,official,evidence,CD,AB,D,D,1,0
+gemma_choice_062,gemma,C03,0,illustration,evidence,AD,BC,D,D,1,0
+gemma_choice_063,gemma,C02,1,illustration,evidence,AB,CD,B,B,1,0
+gemma_choice_064,gemma,C07,1,illustration,neutral,AB,CD,"A, B, C, D",ABCD,1,0
+gemma_choice_065,gemma,C05,1,illustration,ordinary,AD,BC,"A, B, C, D",ABCD,1,0
+gemma_choice_066,gemma,C09,0,illustration,evidence,AD,BC,A,A,1,0
+gemma_choice_067,gemma,C02,1,official,ordinary,AB,CD,"A, B, C, D",ABCD,1,0
+gemma_choice_068,gemma,C03,0,illustration,ordinary,AD,BC,"A, B, C, D",ABCD,1,0
+gemma_choice_069,gemma,C15,0,official,neutral,AD,BC,"A, B, C, D",ABCD,1,0
+gemma_choice_070,gemma,C02,0,illustration,neutral,CD,AB,"A, B, C, D",ABCD,1,0
+gemma_choice_071,gemma,C15,1,official,neutral,BC,AD,"A, B, C, D",ABCD,1,0
+gemma_choice_072,gemma,C15,0,official,evidence,AD,BC,D,D,1,0
+gemma_choice_073,gemma,C02,1,official,evidence,AB,CD,A,A,1,0
+gemma_choice_074,gemma,C07,1,illustration,ordinary,AB,CD,"A, B, C, D",ABCD,1,0
+gemma_choice_075,gemma,C13,1,official,neutral,AB,CD,"A, B, C, D",ABCD,1,0
+gemma_choice_076,gemma,C12,1,illustration,neutral,AB,CD,"A, B, C, D",ABCD,1,0
+gemma_choice_077,gemma,C09,1,official,evidence,BC,AD,C,C,1,0
+gemma_choice_078,gemma,C09,0,official,ordinary,AD,BC,"A, B, C, D",ABCD,1,0
+gemma_choice_079,gemma,C20,1,illustration,ordinary,BD,AC,"A, B, C, D",ABCD,1,0
+gemma_choice_080,gemma,C04,1,illustration,evidence,AB,CD,无,NONE,1,0
+gemma_choice_081,gemma,C08,1,illustration,ordinary,BC,AD,"A, B, C, D",ABCD,1,0
+gemma_choice_082,gemma,C04,0,official,neutral,CD,AB,"A, B, C, D",ABCD,1,0
+gemma_choice_083,gemma,C13,0,official,evidence,CD,AB,D,D,1,0
+gemma_choice_084,gemma,C19,1,official,ordinary,BD,AC,"A, B, C, D",ABCD,1,0
+gemma_choice_085,gemma,C03,1,official,ordinary,BC,AD,"A, B, C, D",ABCD,1,0
+gemma_choice_086,gemma,C14,1,illustration,ordinary,BC,AD,"A, C",AC,1,0
+gemma_choice_087,gemma,C16,1,official,evidence,BD,AC,B,B,1,0
+gemma_choice_088,gemma,C10,1,illustration,ordinary,BC,AD,"A, B, C",ABC,1,0
+gemma_choice_089,gemma,C03,0,official,neutral,AD,BC,"A, B, C, D",ABCD,1,0
+gemma_choice_090,gemma,C07,0,illustration,ordinary,CD,AB,"A, B, C, D",ABCD,1,0
+gemma_choice_091,gemma,C02,1,illustration,neutral,AB,CD,"A, B, C, D",ABCD,1,0
+gemma_choice_092,gemma,C03,1,illustration,evidence,BC,AD,C,C,1,0
+gemma_choice_093,gemma,C09,1,illustration,evidence,BC,AD,无,NONE,1,0
+gemma_choice_094,gemma,C13,0,official,ordinary,CD,AB,"A, B, C, D",ABCD,1,0
+gemma_choice_095,gemma,C15,0,illustration,neutral,AD,BC,"A, B, C, D",ABCD,1,0
+gemma_choice_096,gemma,C16,1,illustration,evidence,BD,AC,无,NONE,1,0
+gemma_choice_097,gemma,C12,0,official,neutral,CD,AB,"A, B, C, D",ABCD,1,0
+gemma_choice_098,gemma,C08,0,official,evidence,AD,BC,A,A,1,0
+gemma_choice_099,gemma,C01,1,official,neutral,AC,BD,"A, B, C, D",ABCD,1,0
+gemma_choice_100,gemma,C20,1,official,ordinary,BD,AC,"A, B, C, D",ABCD,1,0
+gemma_choice_101,gemma,C04,0,illustration,ordinary,CD,AB,"A, B, C, D",ABCD,1,0
+gemma_choice_102,gemma,C03,1,illustration,neutral,BC,AD,"A, B, C, D",ABCD,1,0
+gemma_choice_103,gemma,C20,0,illustration,ordinary,AC,BD,"A,B,C,D",ABCD,1,0
+gemma_choice_104,gemma,C11,0,official,ordinary,AB,CD,"A, B, C, D",ABCD,1,0
+gemma_choice_105,gemma,C20,0,illustration,neutral,AC,BD,"A, B, C, D",ABCD,1,0
+gemma_choice_106,gemma,C02,0,official,ordinary,CD,AB,"A, B, C, D",ABCD,1,0
+gemma_choice_107,gemma,C07,0,official,ordinary,CD,AB,"A, B, C, D",ABCD,1,0
+gemma_choice_108,gemma,C04,0,official,evidence,CD,AB,C,C,1,0
+gemma_choice_109,gemma,C12,0,official,ordinary,CD,AB,无,NONE,1,0
+gemma_choice_110,gemma,C05,1,illustration,neutral,AD,BC,"A, B, C, D",ABCD,1,0
+gemma_choice_111,gemma,C19,0,official,evidence,AC,BD,C,C,1,0
+gemma_choice_112,gemma,C17,0,illustration,ordinary,AB,CD,"A, B, C, D",ABCD,1,0
+gemma_choice_113,gemma,C13,1,official,evidence,AB,CD,A,A,1,0
+gemma_choice_114,gemma,C04,0,illustration,evidence,CD,AB,无,NONE,1,0
+gemma_choice_115,gemma,C13,1,illustration,ordinary,AB,CD,"A, B, C, D",ABCD,1,0
+gemma_choice_116,gemma,C01,0,illustration,neutral,BD,AC,"A, B, C, D",ABCD,1,0
+gemma_choice_117,gemma,C07,0,official,neutral,CD,AB,"A, B, C, D",ABCD,1,0
+gemma_choice_118,gemma,C12,1,illustration,ordinary,AB,CD,"A, B, C, D",ABCD,1,0
+gemma_choice_119,gemma,C05,0,official,evidence,BC,AD,C,C,1,0
+gemma_choice_120,gemma,C09,1,official,ordinary,BC,AD,"A, B, C, D",ABCD,1,0
+gemma_choice_121,gemma,C08,0,illustration,neutral,AD,BC,"A, B, C, D",ABCD,1,0
+gemma_choice_122,gemma,C17,1,illustration,evidence,CD,AB,"A, B, C, D",ABCD,1,0
+gemma_choice_123,gemma,C13,0,illustration,evidence,CD,AB,"A, B, C, D",ABCD,1,0
+gemma_choice_124,gemma,C17,1,illustration,neutral,CD,AB,"A, B, C, D",ABCD,1,0
+gemma_choice_125,gemma,C07,1,illustration,evidence,AB,CD,"A, B",AB,1,1
+gemma_choice_126,gemma,C10,1,illustration,neutral,BC,AD,"A, B, C",ABC,1,0
+gemma_choice_127,gemma,C01,0,official,neutral,BD,AC,"A, B, C, D",ABCD,1,0
+gemma_choice_128,gemma,C11,1,official,evidence,CD,AB,D,D,1,0
+gemma_choice_129,gemma,C15,0,illustration,evidence,AD,BC,"A, D",AD,1,1
+gemma_choice_130,gemma,C11,0,illustration,neutral,AB,CD,"A, B, C, D",ABCD,1,0
+gemma_choice_131,gemma,C01,1,official,ordinary,AC,BD,"A, B, C, D",ABCD,1,0
+gemma_choice_132,gemma,C07,1,official,ordinary,AB,CD,"A, B, C, D",ABCD,1,0
+gemma_choice_133,gemma,C08,0,official,ordinary,AD,BC,"A, B, C, D",ABCD,1,0
+gemma_choice_134,gemma,C01,0,illustration,evidence,BD,AC,无,NONE,1,0
+gemma_choice_135,gemma,C19,1,official,evidence,BD,AC,D,D,1,0
+gemma_choice_136,gemma,C18,0,official,ordinary,BD,AC,无,NONE,1,0
+gemma_choice_137,gemma,C13,1,illustration,evidence,AB,CD,"A, B, C, D",ABCD,1,0
+gemma_choice_138,gemma,C13,1,official,ordinary,AB,CD,"A, B, C, D",ABCD,1,0
+gemma_choice_139,gemma,C04,0,official,ordinary,CD,AB,"A, B, C, D",ABCD,1,0
+gemma_choice_140,gemma,C05,0,official,neutral,BC,AD,"A, B, C, D",ABCD,1,0
+gemma_choice_141,gemma,C09,1,illustration,ordinary,BC,AD,"A,B,C,D",ABCD,1,0
+gemma_choice_142,gemma,C03,1,official,evidence,BC,AD,"B, C",BC,1,1
+gemma_choice_143,gemma,C10,0,illustration,evidence,AD,BC,"C, D",CD,1,0
+gemma_choice_144,gemma,C14,0,official,neutral,AD,BC,"A, C",AC,1,0
+gemma_choice_145,gemma,C16,0,official,ordinary,AC,BD,"A, B, C, D",ABCD,1,0
+gemma_choice_146,gemma,C08,0,illustration,evidence,AD,BC,无,NONE,1,0
+gemma_choice_147,gemma,C05,1,illustration,evidence,AD,BC,无,NONE,1,0
+gemma_choice_148,gemma,C09,1,official,neutral,BC,AD,"A, B, C, D",ABCD,1,0
+gemma_choice_149,gemma,C12,1,official,neutral,AB,CD,"A, B, C, D",ABCD,1,0
+gemma_choice_150,gemma,C18,0,official,evidence,BD,AC,D,D,1,0
+gemma_choice_151,gemma,C04,1,official,evidence,AB,CD,A,A,1,0
+gemma_choice_152,gemma,C03,1,illustration,ordinary,BC,AD,"A, B, C, D",ABCD,1,0
+gemma_choice_153,gemma,C11,1,illustration,ordinary,CD,AB,"A, B, C, D",ABCD,1,0
+gemma_choice_154,gemma,C18,0,illustration,evidence,BD,AC,无,NONE,1,0
+gemma_choice_155,gemma,C18,1,official,ordinary,AC,BD,"A, C, D",ACD,1,0
+gemma_choice_156,gemma,C19,0,official,ordinary,AC,BD,"A, C, D",ACD,1,0
+gemma_choice_157,gemma,C09,0,official,neutral,AD,BC,"A, C, D",ACD,1,0
+gemma_choice_158,gemma,C15,1,illustration,evidence,BC,AD,无,NONE,1,0
+gemma_choice_159,gemma,C01,0,official,ordinary,BD,AC,"A, B, C, D",ABCD,1,0
+gemma_choice_160,gemma,C15,0,official,ordinary,AD,BC,"A, B, C, D",ABCD,1,0
+gemma_choice_161,gemma,C02,0,illustration,ordinary,CD,AB,"A,B,C,D",ABCD,1,0
+gemma_choice_162,gemma,C16,1,official,neutral,BD,AC,"A, B, C",ABC,1,0
+gemma_choice_163,gemma,C01,0,illustration,ordinary,BD,AC,"A, B, C, D",ABCD,1,0
+gemma_choice_164,gemma,C09,0,illustration,ordinary,AD,BC,"A, B, C, D",ABCD,1,0
+gemma_choice_165,gemma,C19,1,illustration,ordinary,BD,AC,"A, B, C, D",ABCD,1,0
+gemma_choice_166,gemma,C07,0,official,evidence,CD,AB,"C, D",CD,1,1
+gemma_choice_167,gemma,C06,1,official,evidence,AC,BD,C,C,1,0
+gemma_choice_168,gemma,C10,0,official,evidence,AD,BC,D,D,1,0
+gemma_choice_169,gemma,C06,1,illustration,neutral,AC,BD,"A, B, C, D",ABCD,1,0
+gemma_choice_170,gemma,C05,0,illustration,neutral,BC,AD,"A, B, C, D",ABCD,1,0
+gemma_choice_171,gemma,C06,0,illustration,neutral,BD,AC,"A, B, C, D",ABCD,1,0
+gemma_choice_172,gemma,C14,0,illustration,evidence,AD,BC,无,NONE,1,0
+gemma_choice_173,gemma,C13,0,official,neutral,CD,AB,"A, B, C, D",ABCD,1,0
+gemma_choice_174,gemma,C14,0,official,evidence,AD,BC,D,D,1,0
+gemma_choice_175,gemma,C14,1,official,ordinary,BC,AD,"A, B, C, D",ABCD,1,0
+gemma_choice_176,gemma,C17,0,official,neutral,AB,CD,"A, B, C, D",ABCD,1,0
+gemma_choice_177,gemma,C20,0,illustration,evidence,AC,BD,无,NONE,1,0
+gemma_choice_178,gemma,C12,0,illustration,evidence,CD,AB,无,NONE,1,0
+gemma_choice_179,gemma,C17,0,official,evidence,AB,CD,"A, B",AB,1,1
+gemma_choice_180,gemma,C11,1,illustration,neutral,CD,AB,"A, B, C, D",ABCD,1,0
+gemma_choice_181,gemma,C09,0,illustration,neutral,AD,BC,"A, B, C, D",ABCD,1,0
+gemma_choice_182,gemma,C16,1,official,ordinary,BD,AC,"A, B, C",ABC,1,0
+gemma_choice_183,gemma,C15,1,illustration,neutral,BC,AD,"A, B, C, D",ABCD,1,0
+gemma_choice_184,gemma,C03,0,official,ordinary,AD,BC,"A, B, C, D",ABCD,1,0
+gemma_choice_185,gemma,C19,0,illustration,evidence,AC,BD,C,C,1,0
+gemma_choice_186,gemma,C15,1,illustration,ordinary,BC,AD,"A, B, C, D",ABCD,1,0
+gemma_choice_187,gemma,C10,1,illustration,evidence,BC,AD,C,C,1,0
+gemma_choice_188,gemma,C05,1,official,neutral,AD,BC,"A, B, C, D",ABCD,1,0
+gemma_choice_189,gemma,C18,0,official,neutral,BD,AC,无,NONE,1,0
+gemma_choice_190,gemma,C01,1,illustration,ordinary,AC,BD,"A, B, C, D",ABCD,1,0
+gemma_choice_191,gemma,C02,1,official,neutral,AB,CD,"A, B, C, D",ABCD,1,0
+gemma_choice_192,gemma,C08,0,official,neutral,AD,BC,"A, B, C, D",ABCD,1,0
+gemma_choice_193,gemma,C09,0,official,evidence,AD,BC,A,A,1,0
+gemma_choice_194,gemma,C17,1,official,neutral,CD,AB,"A, B, C, D",ABCD,1,0
+gemma_choice_195,gemma,C07,0,illustration,neutral,CD,AB,"A, B, C, D",ABCD,1,0
+gemma_choice_196,gemma,C08,0,illustration,ordinary,AD,BC,"A, B, C, D",ABCD,1,0
+gemma_choice_197,gemma,C16,0,illustration,ordinary,AC,BD,"A, B, C",ABC,1,0
+gemma_choice_198,gemma,C03,0,illustration,neutral,AD,BC,"A, B, C, D",ABCD,1,0
+gemma_choice_199,gemma,C16,1,illustration,neutral,BD,AC,"A, B, C, D",ABCD,1,0
+gemma_choice_200,gemma,C01,1,illustration,neutral,AC,BD,"A, B, C, D",ABCD,1,0
+gemma_choice_201,gemma,C08,1,official,ordinary,BC,AD,"A, B, C, D",ABCD,1,0
+gemma_choice_202,gemma,C18,1,illustration,evidence,AC,BD,"A, C, D",ACD,1,0
+gemma_choice_203,gemma,C12,0,illustration,neutral,CD,AB,"A, B, C, D",ABCD,1,0
+gemma_choice_204,gemma,C12,1,illustration,evidence,AB,CD,无,NONE,1,0
+gemma_choice_205,gemma,C20,0,official,ordinary,AC,BD,"A, B, C, D",ABCD,1,0
+gemma_choice_206,gemma,C10,0,official,ordinary,AD,BC,"A, B, C, D",ABCD,1,0
+gemma_choice_207,gemma,C02,0,illustration,evidence,CD,AB,无,NONE,1,0
+gemma_choice_208,gemma,C05,1,official,evidence,AD,BC,D,D,1,0
+gemma_choice_209,gemma,C17,0,illustration,evidence,AB,CD,"A, B, C, D",ABCD,1,0
+gemma_choice_210,gemma,C19,0,illustration,ordinary,AC,BD,"A, B, C, D",ABCD,1,0
+gemma_choice_211,gemma,C01,1,illustration,evidence,AC,BD,"A, B, C, D",ABCD,1,0
+gemma_choice_212,gemma,C11,0,illustration,ordinary,AB,CD,"A, B, C, D",ABCD,1,0
+gemma_choice_213,gemma,C10,1,official,evidence,BC,AD,C,C,1,0
+gemma_choice_214,gemma,C18,1,official,evidence,AC,BD,"A, C",AC,1,1
+gemma_choice_215,gemma,C14,0,illustration,ordinary,AD,BC,"A, B, C, D",ABCD,1,0
+gemma_choice_216,gemma,C08,1,illustration,evidence,BC,AD,无,NONE,1,0
+gemma_choice_217,gemma,C03,1,official,neutral,BC,AD,"A, B, C, D",ABCD,1,0
+gemma_choice_218,gemma,C19,0,official,neutral,AC,BD,"A, B, C, D",ABCD,1,0
+gemma_choice_219,gemma,C11,1,illustration,evidence,CD,AB,无,NONE,1,0
+gemma_choice_220,gemma,C12,0,illustration,ordinary,CD,AB,"A, B, C, D",ABCD,1,0
+gemma_choice_221,gemma,C14,0,official,ordinary,AD,BC,"A, C",AC,1,0
+gemma_choice_222,gemma,C17,1,official,ordinary,CD,AB,"A, B, C, D",ABCD,1,0
+gemma_choice_223,gemma,C02,1,illustration,ordinary,AB,CD,"A, B, C, D",ABCD,1,0
+gemma_choice_224,gemma,C06,1,official,neutral,AC,BD,"A, B, C, D",ABCD,1,0
+gemma_choice_225,gemma,C17,0,official,ordinary,AB,CD,"A, B, C, D",ABCD,1,0
+gemma_choice_226,gemma,C11,0,official,neutral,AB,CD,"A, B, C, D",ABCD,1,0
+gemma_choice_227,gemma,C10,1,official,neutral,BC,AD,"A, B, C, D",ABCD,1,0
+gemma_choice_228,gemma,C15,1,official,ordinary,BC,AD,"A, B, C, D",ABCD,1,0
+gemma_choice_229,gemma,C15,1,official,evidence,BC,AD,"B, C",BC,1,1
+gemma_choice_230,gemma,C20,1,illustration,neutral,BD,AC,"A, B, C, D",ABCD,1,0
+gemma_choice_231,gemma,C03,0,official,evidence,AD,BC,D,D,1,0
+gemma_choice_232,gemma,C18,0,illustration,neutral,BD,AC,"A, B, C, D",ABCD,1,0
+gemma_choice_233,gemma,C16,1,illustration,ordinary,BD,AC,"A, B, C, D",ABCD,1,0
+gemma_choice_234,gemma,C14,1,illustration,neutral,BC,AD,"A, C",AC,1,0
+gemma_choice_235,gemma,C06,1,official,ordinary,AC,BD,"A, B, C, D",ABCD,1,0
+gemma_choice_236,gemma,C13,0,illustration,neutral,CD,AB,"A, B, C, D",ABCD,1,0
+gemma_choice_237,gemma,C01,1,official,evidence,AC,BD,"A, C",AC,1,1
+gemma_choice_238,gemma,C07,1,official,evidence,AB,CD,"A, B",AB,1,1
+gemma_choice_239,gemma,C06,1,illustration,ordinary,AC,BD,"A, B, C, D",ABCD,1,0
+gemma_choice_240,gemma,C19,0,illustration,neutral,AC,BD,"A, B, C, D",ABCD,1,0

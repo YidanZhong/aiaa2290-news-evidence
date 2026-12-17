@@ -1,0 +1,7 @@
+﻿model,variant,scheduled,complete,missing,skipped,retries,chars_mean,chars_median,chars_max,prompt_tokens_mean,prompt_tokens_median,prompt_tokens_max,completion_tokens_mean,completion_tokens_median,completion_tokens_max,seconds_mean,seconds_median,seconds_max,too_long,too_long_rate
+gemma,H,20,20,0,0,0,101.6,102.5,111,3721.3,3721.0,3722,83.6,84.5,89,2.22275,2.158,3.183,13,0.65
+gemma,L,20,20,0,0,0,100.65,101.5,116,3721.3,3721.0,3722,83.35,83.5,96,2.42955,2.175,4.867,11,0.55
+gemma,T,20,20,0,0,0,45.6,46.0,46,121.3,121.0,122,38.7,39.0,40,0.3294,0.3285,0.371,0,0.0
+qwen,H,20,20,0,0,0,85.65,85.5,97,4341.0,4341.0,4341,60.1,60.0,70,2.32385,2.3289999999999997,2.544,0,0.0
+qwen,L,20,19,1,0,1,86.63157894736842,87,95,4341.0,4341,4341,62.10526315789474,62,71,2.337473684210526,2.318,2.579,0,0.0
+qwen,T,20,20,0,0,0,62.4,60.0,75,109.0,109.0,109,43.0,41.0,53,0.2571,0.2525,0.311,0,0.0

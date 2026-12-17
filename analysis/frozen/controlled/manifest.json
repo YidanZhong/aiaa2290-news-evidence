@@ -1,0 +1,22 @@
+{
+  "stage": "controlled",
+  "recorded_utc": "2026-12-17T18:19:02.884262+00:00",
+  "status": "Local input record only. No public preregistration.",
+  "archive_sha256": "3ea850c73041958e21ad64ceb7bbd979e3650127fce08d80b660d09fad8e3164",
+  "files": {
+    "analysis/PROTOCOL.md": "c262bfca460c198a85ce23603f246eab99597efa9eaa8c1ce53fe6d94c6fdd8d",
+    "analysis/freeze.py": "8589a9b330618adbc570855b3f5ea434304a8f0429b142838f68805c1765e42a",
+    "controlled/batch.py": "92ed2a4c20cb998830f39453e5fa0338658e4427d613c088cc53570df44c16de",
+    "controlled/candidate_articles.csv": "247eb1f61ed18fd41bb7d0ab4d86b0132af5ec0ad450537750fce6f2a2667f0b",
+    "controlled/candidate_updates.csv": "ba1c458cf49a8033a2ab89829e5c33a66e7c837a7f9f5738242cb90b0b498f38",
+    "controlled/design.md": "ac981dc1eae31f8bc4a9a96b0ce0ef3924cfdb3f1e1662ed816f87934d0a01bd",
+    "controlled/draft_stimuli.py": "ec315380d3a854d2edbed95c23a89be04d64b2fafdc7642628ce514e6eb9695a",
+    "controlled/lock/manifest.json": "36f875f37dfc8eb6cf4a5b8671a638bb2da99346836cfb06620f9b95b26ddc70",
+    "controlled/lock/plan.jsonl": "140b2c58cd5dd6e4b4323fe47a0f5b759d0ca70fe8f1da06ca8db3e68d1bbc12",
+    "controlled/prompt_examples.csv": "b7323c14bc6b25b12c0fe14d32b35ba52c916d1e2908c2be1fed5fbb7d24b3e8",
+    "controlled/prompts.json": "c276052e5f3cdc33e6d2782aabf4726b6631259433254c154294b01980eda263",
+    "controlled/scoring.md": "4a82939457ba019f332a553c255fbc9f0e981edeb9eeb1974867d3c88c2becb1",
+    "runtime/vlm.py": "2d29905e7d827b7257ab63e5b0fe318866bf83c696449b7297e46917b40ca7fa"
+  },
+  "frames": {}
+}

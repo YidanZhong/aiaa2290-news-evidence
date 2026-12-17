@@ -1,0 +1,8 @@
+{
+  "analysis/frozen/controlled/manifest.json": "3010d4a31520aedaa8710a6996dbcc2980dcf42e1488c925e435f86e5a9aeb0f",
+  "analysis/paired.py": "4701976846d80932be5f581d8e8ee0dea1e0ba936943e83b89ad9e5f004134f0",
+  "analysis/rebuild.py": "4fc5fa818247e90058b07a578dc2a2b75ce3d72058676cc84d2c19e6405ccac5",
+  "controlled/lock/plan.jsonl": "140b2c58cd5dd6e4b4323fe47a0f5b759d0ca70fe8f1da06ca8db3e68d1bbc12",
+  "controlled/results/calls_gemma.jsonl": "c7e20de6cf5d17b502fabbf0b1a3c5a22d24bc56f3a7e61b196e5d20aeb89041",
+  "controlled/results/calls_qwen.jsonl": "63887bf1442372c0e8571cf42299125f1b86e91cd799c3fa4742ffe6006097a9"
+}

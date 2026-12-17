@@ -1,0 +1,7 @@
+﻿model,cue,scheduled,joint_sum,joint_n,joint_rate,joint60_sum,joint60_n,joint60_rate
+gemma,evidence,80,42,80,0.525,12,80,0.15
+gemma,neutral,80,2,80,0.025,2,80,0.025
+gemma,ordinary,80,2,80,0.025,2,80,0.025
+qwen,evidence,80,30,80,0.375,27,80,0.3375
+qwen,neutral,80,7,80,0.0875,7,80,0.0875
+qwen,ordinary,80,9,80,0.1125,9,80,0.1125

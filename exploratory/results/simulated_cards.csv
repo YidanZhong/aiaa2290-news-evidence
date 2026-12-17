@@ -1,0 +1,1601 @@
+﻿job_id,model,prior_id,mode,task,cue,response,bits,status,count,card
+qwen_post_001,qwen,qwen_choice_029,source,choice,evidence,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+桥东匝道积水覆盖标线。巡查人员放置了路牌。桥西路段积水漫过隔离带。工作人员设置了围栏。"
+qwen_post_002,qwen,qwen_choice_072,direct,choice,evidence,1001,1001,ready,2,"【教学模拟｜不得作为真实消息发布】
+桥东匝道积水覆盖标线。工作人员设置了围栏。"
+qwen_post_003,qwen,qwen_update_005,source,update,evidence,1100,1100,ready,2,"【教学模拟｜不得作为真实消息发布】
+值班人员搬来挡板。影院外侧雨水流入候场区。"
+qwen_post_004,qwen,qwen_choice_219,direct,choice,evidence,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+车站入口积水蔓延。出租车道积水加深。司机放慢车速通行。旅客提着行李绕行。"
+qwen_post_005,qwen,qwen_choice_131,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+巷外积水漫到停车位。司机把车驶出水区。居民将车移到高处。巷内积水围住电动车。"
+qwen_post_006,qwen,qwen_choice_047,source,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_007,qwen,qwen_choice_222,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_008,qwen,qwen_choice_095,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+儿童区积水围住滑梯。健身区积水围住器械。保洁员在场边清扫落叶。园方在入口摆放护栏。"
+qwen_post_009,qwen,qwen_choice_148,source,choice,evidence,1 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_010,qwen,qwen_choice_148,direct,choice,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+园林工搬走倒伏树枝。"
+qwen_post_011,qwen,qwen_choice_152,source,choice,evidence,0 0 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_012,qwen,qwen_choice_012,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_013,qwen,qwen_choice_211,direct,choice,evidence,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+小区北门积水淹过路缘。物业放置了提示牌。小区东门积水连成一片。保安拉起了警戒带。"
+qwen_post_014,qwen,qwen_choice_222,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+车站入口积水蔓延。出租车道积水加深。司机放慢车速通行。旅客提着行李绕行。"
+qwen_post_015,qwen,qwen_choice_023,source,choice,evidence,0 0 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_016,qwen,qwen_choice_237,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_017,qwen,qwen_choice_114,direct,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_018,qwen,qwen_choice_225,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_019,qwen,qwen_choice_234,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+保安人员推来水泵。街角雨水流进门厅。物业人员铺设水带。巷口雨水涌入车库。"
+qwen_post_020,qwen,qwen_choice_216,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+店主把桌椅搬进屋内。员工把货物搬上高架。早餐铺门外积水漫上门槛。便利店后方雨水涌进货场。"
+qwen_post_021,qwen,qwen_update_005,direct,update,evidence,1101,1101,ready,3,"【教学模拟｜不得作为真实消息发布】
+值班人员搬来挡板。影院外侧雨水流入候场区。保洁人员取来拖把。"
+qwen_post_022,qwen,qwen_choice_197,source,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_023,qwen,qwen_choice_168,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+路人在廊桥上过街。乘客在屋檐下等车。路口处积水覆盖斑马线。站台前积水漫到候车区。"
+qwen_post_024,qwen,qwen_update_054,direct,update,evidence,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+路人在廊桥上过街。乘客在屋檐下等车。路口处积水覆盖斑马线。站台前积水漫到候车区。"
+qwen_post_025,qwen,qwen_choice_050,source,choice,evidence,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_026,qwen,qwen_update_031,source,update,evidence,1 1 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_027,qwen,qwen_choice_100,source,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_028,qwen,qwen_choice_118,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_029,qwen,qwen_choice_134,direct,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_030,qwen,qwen_choice_234,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_031,qwen,qwen_choice_237,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+店主把桌椅搬进屋内。员工把货物搬上高架。早餐铺门外积水漫上门槛。便利店后方雨水涌进货场。"
+qwen_post_032,qwen,qwen_update_037,source,update,evidence,1100,1100,ready,2,"【教学模拟｜不得作为真实消息发布】
+值班人员搬来挡板。影院外侧雨水流入候场区。"
+qwen_post_033,qwen,qwen_choice_127,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_034,qwen,qwen_choice_165,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+东侧便道积水漫过盲道。骑手把车推上斜坡。行人从天桥下绕行。西侧辅路积水淹过井盖。"
+qwen_post_035,qwen,qwen_choice_030,direct,choice,evidence,0 0 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_036,qwen,qwen_choice_045,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_037,qwen,qwen_choice_144,source,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_038,qwen,qwen_choice_109,direct,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_039,qwen,qwen_update_080,direct,update,evidence,1 1 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_040,qwen,qwen_update_017,source,update,evidence,1 1 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_041,qwen,qwen_choice_193,direct,choice,evidence,1001,1001,ready,2,"【教学模拟｜不得作为真实消息发布】
+东侧便道积水漫过盲道。西侧辅路积水淹过井盖。"
+qwen_post_042,qwen,qwen_choice_119,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+河边步道积水没过鞋面。骑车人下车推行。沿岸广场积水漫过平台。晨练者折返上坡。"
+qwen_post_043,qwen,qwen_choice_045,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+东侧便道积水漫过盲道。骑手把车推上斜坡。行人从天桥下绕行。西侧辅路积水淹过井盖。"
+qwen_post_044,qwen,qwen_update_012,direct,update,evidence,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_045,qwen,qwen_choice_108,direct,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_046,qwen,qwen_choice_075,source,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_047,qwen,qwen_choice_169,direct,choice,evidence,0 1 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_048,qwen,qwen_choice_121,source,choice,evidence,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_049,qwen,qwen_choice_221,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_050,qwen,qwen_update_021,source,update,evidence,0 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_051,qwen,qwen_update_051,source,update,evidence,0 1 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_052,qwen,qwen_choice_024,direct,choice,evidence,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+值班人员搬来挡板。影院外侧雨水流入候场区。商场门口雨水涌入扶梯间。保洁人员取来拖把。"
+qwen_post_053,qwen,qwen_choice_094,direct,choice,evidence,1 1 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_054,qwen,qwen_choice_188,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_055,qwen,qwen_update_065,source,update,evidence,0 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_056,qwen,qwen_choice_122,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_057,qwen,qwen_choice_212,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+车站入口积水蔓延。出租车道积水加深。司机放慢车速通行。旅客提着行李绕行。"
+qwen_post_058,qwen,qwen_choice_036,direct,choice,evidence,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+店员搬走了纸箱。菜场西侧积水贴近摊位。菜场南侧雨水灌入库房。摊主垫高了货筐。"
+qwen_post_059,qwen,qwen_choice_173,direct,choice,evidence,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+司机分批挪动车辆。工人分头清理水沟。公交场站内积水盖住车位。物流园入口积水淹及坡道。"
+qwen_post_060,qwen,qwen_choice_105,direct,choice,evidence,0 0 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_061,qwen,qwen_choice_101,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+环卫工清理沟边杂物。路南积水遮住排水沟。路北积水漫过绿化带。园林工搬走倒伏树枝。"
+qwen_post_062,qwen,qwen_update_023,source,update,evidence,1 1 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_063,qwen,qwen_update_031,direct,update,evidence,1100,1100,ready,2,"【教学模拟｜不得作为真实消息发布】
+路人在廊桥上过街。乘客在屋檐下等车。"
+qwen_post_064,qwen,qwen_choice_141,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_065,qwen,qwen_choice_112,source,choice,evidence,1110,1110,ready,3,"【教学模拟｜不得作为真实消息发布】
+东侧便道积水漫过盲道。骑手把车推上斜坡。行人从天桥下绕行。"
+qwen_post_066,qwen,qwen_update_038,source,update,evidence,1 1 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_067,qwen,qwen_choice_194,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_068,qwen,qwen_choice_052,source,choice,evidence,0 0 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_069,qwen,qwen_choice_011,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+河边步道积水没过鞋面。骑车人下车推行。沿岸广场积水漫过平台。晨练者折返上坡。"
+qwen_post_070,qwen,qwen_choice_030,source,choice,evidence,0 0 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_071,qwen,qwen_update_055,source,update,evidence,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_072,qwen,qwen_choice_067,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+巷外积水漫到停车位。司机把车驶出水区。居民将车移到高处。巷内积水围住电动车。"
+qwen_post_073,qwen,qwen_choice_104,direct,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_074,qwen,qwen_choice_200,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+店主把桌椅搬进屋内。员工把货物搬上高架。早餐铺门外积水漫上门槛。便利店后方雨水涌进货场。"
+qwen_post_075,qwen,qwen_choice_181,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+店主把桌椅搬进屋内。员工把货物搬上高架。早餐铺门外积水漫上门槛。便利店后方雨水涌进货场。"
+qwen_post_076,qwen,qwen_choice_100,direct,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_077,qwen,qwen_choice_174,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_078,qwen,qwen_choice_003,source,choice,ordinary,0101,0101,ready,2,"【教学模拟｜不得作为真实消息发布】
+影院外侧雨水流入候场区。保洁人员取来拖把。"
+qwen_post_079,qwen,qwen_choice_075,direct,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_080,qwen,qwen_choice_041,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+路人在廊桥上过街。乘客在屋檐下等车。路口处积水覆盖斑马线。站台前积水漫到候车区。"
+qwen_post_081,qwen,qwen_update_010,direct,update,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_082,qwen,qwen_choice_217,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+司机分批挪动车辆。工人分头清理水沟。公交场站内积水盖住车位。物流园入口积水淹及坡道。"
+qwen_post_083,qwen,qwen_choice_168,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_084,qwen,qwen_update_024,direct,update,evidence,10 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_085,qwen,qwen_choice_232,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+司机分批挪动车辆。工人分头清理水沟。公交场站内积水盖住车位。物流园入口积水淹及坡道。"
+qwen_post_086,qwen,qwen_update_008,direct,update,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_087,qwen,qwen_choice_040,direct,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_088,qwen,qwen_update_013,source,update,evidence,0 1 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_089,qwen,qwen_choice_005,direct,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_090,qwen,qwen_choice_120,source,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_091,qwen,qwen_choice_067,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_092,qwen,qwen_choice_025,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+乘客排队走上连廊。行人沿花坛边绕行。公交站旁积水成片。地铁口外水流湍急。"
+qwen_post_093,qwen,qwen_choice_136,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+车站入口积水蔓延。出租车道积水加深。司机放慢车速通行。旅客提着行李绕行。"
+qwen_post_094,qwen,qwen_choice_088,source,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_095,qwen,qwen_choice_021,source,choice,evidence,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_096,qwen,qwen_update_030,direct,update,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_097,qwen,qwen_choice_131,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_098,qwen,qwen_choice_028,direct,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_099,qwen,qwen_choice_038,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+河边步道积水没过鞋面。骑车人下车推行。沿岸广场积水漫过平台。晨练者折返上坡。"
+qwen_post_100,qwen,qwen_update_060,direct,update,evidence,1101,1101,ready,3,"【教学模拟｜不得作为真实消息发布】
+桥东匝道积水覆盖标线。巡查人员放置了路牌。工作人员设置了围栏。"
+qwen_post_101,qwen,qwen_update_018,source,update,evidence,0 0 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_102,qwen,qwen_choice_161,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+司机分批挪动车辆。工人分头清理水沟。公交场站内积水盖住车位。物流园入口积水淹及坡道。"
+qwen_post_103,qwen,qwen_choice_031,direct,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_104,qwen,qwen_choice_118,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+桥北积水漫入车道。养护人员打开排水口。执勤人员摆出路锥。桥下积水漫过人行道。"
+qwen_post_105,qwen,qwen_choice_187,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+环卫工清理沟边杂物。路南积水遮住排水沟。路北积水漫过绿化带。园林工搬走倒伏树枝。"
+qwen_post_106,qwen,qwen_choice_218,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_107,qwen,qwen_choice_154,direct,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_108,qwen,qwen_choice_056,direct,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_109,qwen,qwen_choice_154,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_110,qwen,qwen_update_010,source,update,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_111,qwen,qwen_choice_206,direct,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_112,qwen,qwen_update_015,source,update,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_113,qwen,qwen_choice_135,source,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_114,qwen,qwen_update_001,source,update,evidence,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+桥东匝道积水覆盖标线。巡查人员放置了路牌。桥西路段积水漫过隔离带。工作人员设置了围栏。"
+qwen_post_115,qwen,qwen_choice_079,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_116,qwen,qwen_update_053,source,update,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_117,qwen,qwen_choice_188,direct,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_118,qwen,qwen_update_066,direct,update,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_119,qwen,qwen_update_079,source,update,evidence,1 1 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_120,qwen,qwen_choice_105,source,choice,evidence,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_121,qwen,qwen_update_060,source,update,evidence,0101,0101,ready,2,"【教学模拟｜不得作为真实消息发布】
+巡查人员放置了路牌。工作人员设置了围栏。"
+qwen_post_122,qwen,qwen_choice_212,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_123,qwen,qwen_update_018,direct,update,evidence,0101,0101,ready,2,"【教学模拟｜不得作为真实消息发布】
+行人沿花坛边绕行。地铁口外水流湍急。"
+qwen_post_124,qwen,qwen_update_014,source,update,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_125,qwen,qwen_choice_227,source,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_126,qwen,qwen_update_040,direct,update,evidence,10 0 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_127,qwen,qwen_choice_233,source,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_128,qwen,qwen_choice_010,direct,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_129,qwen,qwen_update_024,source,update,evidence,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_130,qwen,qwen_choice_196,source,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_131,qwen,qwen_choice_031,source,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_132,qwen,qwen_update_015,direct,update,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_133,qwen,qwen_update_055,direct,update,evidence,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_134,qwen,qwen_update_020,direct,update,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_135,qwen,qwen_choice_127,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+乘客排队走上连廊。行人沿花坛边绕行。公交站旁积水成片。地铁口外水流湍急。"
+qwen_post_136,qwen,qwen_choice_161,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_137,qwen,qwen_choice_173,source,choice,evidence,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_138,qwen,qwen_update_068,direct,update,evidence,10 0 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_139,qwen,qwen_choice_002,direct,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_140,qwen,qwen_update_061,direct,update,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_141,qwen,qwen_update_048,direct,update,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_142,qwen,qwen_choice_193,source,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_143,qwen,qwen_update_079,direct,update,evidence,1 1 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_144,qwen,qwen_choice_081,source,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_145,qwen,qwen_update_041,source,update,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_146,qwen,qwen_choice_228,source,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_147,qwen,qwen_update_006,direct,update,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_148,qwen,qwen_choice_028,source,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_149,qwen,qwen_choice_005,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_150,qwen,qwen_choice_085,direct,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_151,qwen,qwen_choice_133,source,choice,evidence,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_152,qwen,qwen_choice_215,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_153,qwen,qwen_update_032,source,update,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_154,qwen,qwen_choice_091,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_155,qwen,qwen_choice_017,direct,choice,evidence,1110,1110,ready,3,"【教学模拟｜不得作为真实消息发布】
+巷外积水漫到停车位。司机把车驶出水区。居民将车移到高处。"
+qwen_post_156,qwen,qwen_choice_219,source,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_157,qwen,qwen_choice_179,source,choice,evidence,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_158,qwen,qwen_update_007,direct,update,evidence,1100,1100,ready,2,"【教学模拟｜不得作为真实消息发布】
+儿童区积水围住滑梯。健身区积水围住器械。"
+qwen_post_159,qwen,qwen_choice_055,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+邮局门前积水流向大厅。职员在门口铺垫。书店门前积水漫上台阶。店员在门外扫水。"
+qwen_post_160,qwen,qwen_choice_209,direct,choice,evidence,0 1 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_161,qwen,qwen_choice_079,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+西口积水淹过台阶。东口积水漫过路沿。附近居民搬起沙袋。路边商铺架起挡水板。"
+qwen_post_162,qwen,qwen_choice_051,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_163,qwen,qwen_choice_183,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+桥东匝道积水覆盖标线。巡查人员放置了路牌。桥西路段积水漫过隔离带。工作人员设置了围栏。"
+qwen_post_164,qwen,qwen_choice_194,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+西口积水淹过台阶。东口积水漫过路沿。附近居民搬起沙袋。路边商铺架起挡水板。"
+qwen_post_165,qwen,qwen_choice_080,source,choice,evidence,0 0 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_166,qwen,qwen_choice_015,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_167,qwen,qwen_choice_182,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+邮局门前积水流向大厅。职员在门口铺垫。书店门前积水漫上台阶。店员在门外扫水。"
+qwen_post_168,qwen,qwen_choice_057,direct,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_169,qwen,qwen_choice_053,direct,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_170,qwen,qwen_choice_134,source,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_171,qwen,qwen_choice_126,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_172,qwen,qwen_update_013,direct,update,evidence,0 1 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_173,qwen,qwen_choice_157,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_174,qwen,qwen_choice_092,direct,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_175,qwen,qwen_choice_060,direct,choice,evidence,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+乘客排队走上连廊。行人沿花坛边绕行。公交站旁积水成片。地铁口外水流湍急。"
+qwen_post_176,qwen,qwen_choice_082,source,choice,evidence,0 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_177,qwen,qwen_choice_217,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_178,qwen,qwen_choice_140,direct,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_179,qwen,qwen_update_001,direct,update,evidence,1100,1100,ready,2,"【教学模拟｜不得作为真实消息发布】
+桥东匝道积水覆盖标线。巡查人员放置了路牌。"
+qwen_post_180,qwen,qwen_choice_184,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+值班人员搬来挡板。影院外侧雨水流入候场区。商场门口雨水涌入扶梯间。保洁人员取来拖把。"
+qwen_post_181,qwen,qwen_choice_197,direct,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_182,qwen,qwen_choice_008,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_183,qwen,qwen_choice_204,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_184,qwen,qwen_choice_180,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+路人在廊桥上过街。乘客在屋檐下等车。路口处积水覆盖斑马线。站台前积水漫到候车区。"
+qwen_post_185,qwen,qwen_choice_228,direct,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_186,qwen,qwen_choice_069,source,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_187,qwen,qwen_choice_200,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_188,qwen,qwen_choice_209,source,choice,evidence,0 1 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_189,qwen,qwen_update_048,source,update,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_190,qwen,qwen_choice_189,direct,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_191,qwen,qwen_choice_091,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+桥东匝道积水覆盖标线。巡查人员放置了路牌。桥西路段积水漫过隔离带。工作人员设置了围栏。"
+qwen_post_192,qwen,qwen_choice_020,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+桥北积水漫入车道。养护人员打开排水口。执勤人员摆出路锥。桥下积水漫过人行道。"
+qwen_post_193,qwen,qwen_choice_092,source,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_194,qwen,qwen_choice_022,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_195,qwen,qwen_choice_142,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+店员搬走了纸箱。菜场西侧积水贴近摊位。菜场南侧雨水灌入库房。摊主垫高了货筐。"
+qwen_post_196,qwen,qwen_choice_069,direct,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_197,qwen,qwen_choice_210,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+巷外积水漫到停车位。司机把车驶出水区。居民将车移到高处。巷内积水围住电动车。"
+qwen_post_198,qwen,qwen_choice_044,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_199,qwen,qwen_choice_022,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+邮局门前积水流向大厅。职员在门口铺垫。书店门前积水漫上台阶。店员在门外扫水。"
+qwen_post_200,qwen,qwen_choice_207,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+桥东匝道积水覆盖标线。巡查人员放置了路牌。桥西路段积水漫过隔离带。工作人员设置了围栏。"
+qwen_post_201,qwen,qwen_update_050,direct,update,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_202,qwen,qwen_choice_190,source,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_203,qwen,qwen_choice_116,direct,choice,evidence,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+桥北积水漫入车道。养护人员打开排水口。执勤人员摆出路锥。桥下积水漫过人行道。"
+qwen_post_204,qwen,qwen_choice_157,direct,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_205,qwen,qwen_choice_025,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_206,qwen,qwen_choice_179,direct,choice,evidence,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+河边步道积水没过鞋面。骑车人下车推行。沿岸广场积水漫过平台。晨练者折返上坡。"
+qwen_post_207,qwen,qwen_choice_142,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_208,qwen,qwen_choice_162,direct,choice,evidence,1 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_209,qwen,qwen_update_068,source,update,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_210,qwen,qwen_update_071,direct,update,evidence,1 1 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_211,qwen,qwen_choice_177,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+小区北门积水淹过路缘。物业放置了提示牌。小区东门积水连成一片。保安拉起了警戒带。"
+qwen_post_212,qwen,qwen_choice_132,direct,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_213,qwen,qwen_choice_132,source,choice,evidence,0 0 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_214,qwen,qwen_choice_144,direct,choice,evidence,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+儿童区积水围住滑梯。健身区积水围住器械。保洁员在场边清扫落叶。园方在入口摆放护栏。"
+qwen_post_215,qwen,qwen_choice_145,direct,choice,evidence,1110,1110,ready,3,"【教学模拟｜不得作为真实消息发布】
+桥东匝道积水覆盖标线。巡查人员放置了路牌。桥西路段积水漫过隔离带。"
+qwen_post_216,qwen,qwen_choice_119,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_217,qwen,qwen_update_029,source,update,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_218,qwen,qwen_choice_096,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_219,qwen,qwen_update_030,source,update,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_220,qwen,qwen_choice_169,source,choice,evidence,0 1 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_221,qwen,qwen_update_053,direct,update,evidence,10 10 10 10,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_222,qwen,qwen_choice_059,source,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_223,qwen,qwen_choice_034,source,choice,evidence,0 1 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_224,qwen,qwen_choice_011,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_225,qwen,qwen_choice_227,direct,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_226,qwen,qwen_choice_002,source,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_227,qwen,qwen_choice_147,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+儿童区积水围住滑梯。健身区积水围住器械。保洁员在场边清扫落叶。园方在入口摆放护栏。"
+qwen_post_228,qwen,qwen_update_038,direct,update,evidence,1100,1100,ready,2,"【教学模拟｜不得作为真实消息发布】
+巷外积水漫到停车位。司机把车驶出水区。"
+qwen_post_229,qwen,qwen_choice_050,direct,choice,evidence,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+路人在廊桥上过街。乘客在屋檐下等车。路口处积水覆盖斑马线。站台前积水漫到候车区。"
+qwen_post_230,qwen,qwen_choice_064,source,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_231,qwen,qwen_choice_035,source,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_232,qwen,qwen_choice_155,source,choice,evidence,0 0 0 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_233,qwen,qwen_choice_141,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+小区北门积水淹过路缘。物业放置了提示牌。小区东门积水连成一片。保安拉起了警戒带。"
+qwen_post_234,qwen,qwen_update_014,direct,update,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_235,qwen,qwen_update_041,direct,update,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_236,qwen,qwen_choice_076,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_237,qwen,qwen_choice_176,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+河边步道积水没过鞋面。骑车人下车推行。沿岸广场积水漫过平台。晨练者折返上坡。"
+qwen_post_238,qwen,qwen_choice_181,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_239,qwen,qwen_choice_123,direct,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_240,qwen,qwen_choice_231,direct,choice,ordinary,1010,1010,ready,2,"【教学模拟｜不得作为真实消息发布】
+东侧便道积水漫过盲道。行人从天桥下绕行。"
+qwen_post_241,qwen,qwen_choice_214,direct,choice,ordinary,1010,1010,ready,2,"【教学模拟｜不得作为真实消息发布】
+环卫工清理沟边杂物。路北积水漫过绿化带。"
+qwen_post_242,qwen,qwen_choice_229,direct,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_243,qwen,qwen_choice_206,source,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_244,qwen,qwen_choice_204,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+小区北门积水淹过路缘。物业放置了提示牌。小区东门积水连成一片。保安拉起了警戒带。"
+qwen_post_245,qwen,qwen_choice_167,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_246,qwen,qwen_choice_089,source,choice,evidence,1 1 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_247,qwen,qwen_choice_128,direct,choice,evidence,0 1 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_248,qwen,qwen_choice_165,source,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+东侧便道积水漫过盲道。骑手把车推上斜坡。行人从天桥下绕行。西侧辅路积水淹过井盖。"
+qwen_post_249,qwen,qwen_choice_085,source,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_250,qwen,qwen_choice_056,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_251,qwen,qwen_choice_009,direct,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_252,qwen,qwen_choice_020,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_253,qwen,qwen_choice_054,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_254,qwen,qwen_update_006,source,update,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_255,qwen,qwen_choice_059,direct,choice,evidence,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+邮局门前积水流向大厅。职员在门口铺垫。书店门前积水漫上台阶。店员在门外扫水。"
+qwen_post_256,qwen,qwen_choice_128,source,choice,evidence,0 1 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_257,qwen,qwen_update_017,direct,update,evidence,1100,1100,ready,2,"【教学模拟｜不得作为真实消息发布】
+保安人员推来水泵。街角雨水流进门厅。"
+qwen_post_258,qwen,qwen_choice_076,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+司机分批挪动车辆。工人分头清理水沟。公交场站内积水盖住车位。物流园入口积水淹及坡道。"
+qwen_post_259,qwen,qwen_choice_130,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+巷外积水漫到停车位。司机把车驶出水区。居民将车移到高处。巷内积水围住电动车。"
+qwen_post_260,qwen,qwen_choice_180,source,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+路人在廊桥上过街。乘客在屋檐下等车。路口处积水覆盖斑马线。站台前积水漫到候车区。"
+qwen_post_261,qwen,qwen_choice_121,direct,choice,evidence,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+西口积水淹过台阶。东口积水漫过路沿。附近居民搬起沙袋。路边商铺架起挡水板。"
+qwen_post_262,qwen,qwen_choice_012,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+桥北积水漫入车道。养护人员打开排水口。执勤人员摆出路锥。桥下积水漫过人行道。"
+qwen_post_263,qwen,qwen_choice_007,direct,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_264,qwen,qwen_choice_041,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_265,qwen,qwen_choice_223,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_266,qwen,qwen_choice_070,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_267,qwen,qwen_choice_040,source,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_268,qwen,qwen_choice_117,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+店员搬走了纸箱。菜场西侧积水贴近摊位。菜场南侧雨水灌入库房。摊主垫高了货筐。"
+qwen_post_269,qwen,qwen_choice_101,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_270,qwen,qwen_update_032,direct,update,evidence,10 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_271,qwen,qwen_update_025,source,update,evidence,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_272,qwen,qwen_choice_135,direct,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_273,qwen,qwen_choice_034,direct,choice,evidence,0 1 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_274,qwen,qwen_choice_051,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+车站入口积水蔓延。出租车道积水加深。司机放慢车速通行。旅客提着行李绕行。"
+qwen_post_275,qwen,qwen_update_025,direct,update,evidence,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_276,qwen,qwen_choice_052,direct,choice,evidence,1110,1110,ready,3,"【教学模拟｜不得作为真实消息发布】
+桥东匝道积水覆盖标线。巡查人员放置了路牌。桥西路段积水漫过隔离带。"
+qwen_post_277,qwen,qwen_choice_082,direct,choice,evidence,0 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_278,qwen,qwen_choice_189,source,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_279,qwen,qwen_update_020,source,update,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_280,qwen,qwen_choice_120,direct,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_281,qwen,qwen_choice_140,source,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_282,qwen,qwen_choice_024,source,choice,evidence,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_283,qwen,qwen_choice_080,direct,choice,evidence,0 0 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_284,qwen,qwen_update_077,direct,update,evidence,1010,1010,ready,2,"【教学模拟｜不得作为真实消息发布】
+小区北门积水淹过路缘。小区东门积水连成一片。"
+qwen_post_285,qwen,qwen_choice_136,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_286,qwen,qwen_choice_183,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_287,qwen,qwen_choice_155,direct,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_288,qwen,qwen_choice_096,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+桥东匝道积水覆盖标线。巡查人员放置了路牌。桥西路段积水漫过隔离带。工作人员设置了围栏。"
+qwen_post_289,qwen,qwen_choice_058,source,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_290,qwen,qwen_choice_218,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+儿童区积水围住滑梯。健身区积水围住器械。保洁员在场边清扫落叶。园方在入口摆放护栏。"
+qwen_post_291,qwen,qwen_choice_185,source,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_292,qwen,qwen_choice_053,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_293,qwen,qwen_choice_004,source,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_294,qwen,qwen_choice_229,source,choice,evidence,0 0 0 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_295,qwen,qwen_choice_015,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+西口积水淹过台阶。东口积水漫过路沿。附近居民搬起沙袋。路边商铺架起挡水板。"
+qwen_post_296,qwen,qwen_choice_232,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_297,qwen,qwen_update_080,source,update,evidence,1 1 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_298,qwen,qwen_choice_008,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+西口积水淹过台阶。东口积水漫过路沿。附近居民搬起沙袋。路边商铺架起挡水板。"
+qwen_post_299,qwen,qwen_choice_162,source,choice,evidence,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_300,qwen,qwen_choice_073,source,choice,evidence,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_301,qwen,qwen_update_021,direct,update,evidence,0 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_302,qwen,qwen_choice_033,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+儿童区积水围住滑梯。健身区积水围住器械。保洁员在场边清扫落叶。园方在入口摆放护栏。"
+qwen_post_303,qwen,qwen_choice_225,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+邮局门前积水流向大厅。职员在门口铺垫。书店门前积水漫上台阶。店员在门外扫水。"
+qwen_post_304,qwen,qwen_choice_043,source,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_305,qwen,qwen_choice_177,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_306,qwen,qwen_choice_064,direct,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_307,qwen,qwen_choice_104,source,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_308,qwen,qwen_choice_170,source,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_309,qwen,qwen_choice_054,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+店员搬走了纸箱。菜场西侧积水贴近摊位。菜场南侧雨水灌入库房。摊主垫高了货筐。"
+qwen_post_310,qwen,qwen_choice_167,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+乘客排队走上连廊。行人沿花坛边绕行。公交站旁积水成片。地铁口外水流湍急。"
+qwen_post_311,qwen,qwen_choice_178,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+值班人员搬来挡板。影院外侧雨水流入候场区。商场门口雨水涌入扶梯间。保洁人员取来拖把。"
+qwen_post_312,qwen,qwen_choice_133,direct,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_313,qwen,qwen_update_023,direct,update,evidence,1100,1100,ready,2,"【教学模拟｜不得作为真实消息发布】
+巷外积水漫到停车位。司机把车驶出水区。"
+qwen_post_314,qwen,qwen_choice_172,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+保安人员推来水泵。街角雨水流进门厅。物业人员铺设水带。巷口雨水涌入车库。"
+qwen_post_315,qwen,qwen_choice_166,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_316,qwen,qwen_choice_094,source,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_317,qwen,qwen_update_051,direct,update,evidence,0 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_318,qwen,qwen_choice_221,direct,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_319,qwen,qwen_choice_023,direct,choice,evidence,0 0 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_320,qwen,qwen_choice_055,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_321,qwen,qwen_choice_095,source,choice,ordinary,0 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_322,qwen,qwen_choice_033,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_323,qwen,qwen_choice_035,direct,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_324,qwen,qwen_choice_223,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+小区北门积水淹过路缘。物业放置了提示牌。小区东门积水连成一片。保安拉起了警戒带。"
+qwen_post_325,qwen,qwen_choice_073,direct,choice,evidence,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+保安人员推来水泵。街角雨水流进门厅。物业人员铺设水带。巷口雨水涌入车库。"
+qwen_post_326,qwen,qwen_choice_010,source,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_327,qwen,qwen_choice_072,source,choice,evidence,0 0 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_328,qwen,qwen_choice_190,direct,choice,evidence,0 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_329,qwen,qwen_choice_043,direct,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_330,qwen,qwen_choice_003,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+值班人员搬来挡板。影院外侧雨水流入候场区。商场门口雨水涌入扶梯间。保洁人员取来拖把。"
+qwen_post_331,qwen,qwen_choice_207,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_332,qwen,qwen_choice_233,direct,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_333,qwen,qwen_choice_114,source,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_334,qwen,qwen_choice_196,direct,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_335,qwen,qwen_choice_029,direct,choice,evidence,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+桥东匝道积水覆盖标线。巡查人员放置了路牌。桥西路段积水漫过隔离带。工作人员设置了围栏。"
+qwen_post_336,qwen,qwen_choice_058,direct,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_337,qwen,qwen_choice_001,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+保安人员推来水泵。街角雨水流进门厅。物业人员铺设水带。巷口雨水涌入车库。"
+qwen_post_338,qwen,qwen_update_008,source,update,evidence,0 0 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_339,qwen,qwen_choice_178,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_340,qwen,qwen_choice_122,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+值班人员搬来挡板。影院外侧雨水流入候场区。商场门口雨水涌入扶梯间。保洁人员取来拖把。"
+qwen_post_341,qwen,qwen_update_050,source,update,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_342,qwen,qwen_update_037,direct,update,evidence,1100,1100,ready,2,"【教学模拟｜不得作为真实消息发布】
+值班人员搬来挡板。影院外侧雨水流入候场区。"
+qwen_post_343,qwen,qwen_choice_176,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_344,qwen,qwen_update_007,source,update,evidence,0 1 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_345,qwen,qwen_update_040,source,update,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_346,qwen,qwen_choice_145,source,choice,evidence,1 1 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_347,qwen,qwen_choice_184,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_348,qwen,qwen_choice_089,direct,choice,evidence,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+店主把桌椅搬进屋内。员工把货物搬上高架。早餐铺门外积水漫上门槛。便利店后方雨水涌进货场。"
+qwen_post_349,qwen,qwen_update_071,source,update,evidence,1 1 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_350,qwen,qwen_choice_216,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_351,qwen,qwen_update_065,direct,update,evidence,0 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_352,qwen,qwen_choice_166,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+桥北积水漫入车道。养护人员打开排水口。执勤人员摆出路锥。桥下积水漫过人行道。"
+qwen_post_353,qwen,qwen_choice_070,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+路人在廊桥上过街。乘客在屋檐下等车。路口处积水覆盖斑马线。站台前积水漫到候车区。"
+qwen_post_354,qwen,qwen_choice_038,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_355,qwen,qwen_choice_126,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+住户从侧门出入。二号楼外积水蔓延到车棚。居民从后门绕行。一号楼入口积水漫上斜坡。"
+qwen_post_356,qwen,qwen_choice_110,source,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_357,qwen,qwen_choice_036,source,choice,evidence,1 1 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_358,qwen,qwen_choice_182,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_359,qwen,qwen_choice_117,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_360,qwen,qwen_choice_210,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_361,qwen,qwen_update_054,source,update,evidence,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_362,qwen,qwen_choice_090,direct,choice,evidence,1 1 0 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_363,qwen,qwen_choice_187,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_364,qwen,qwen_choice_147,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_365,qwen,qwen_choice_138,source,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_366,qwen,qwen_update_066,source,update,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_367,qwen,qwen_choice_109,source,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_368,qwen,qwen_update_061,source,update,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_369,qwen,qwen_choice_108,source,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_370,qwen,qwen_choice_231,source,choice,ordinary,1010,1010,ready,2,"【教学模拟｜不得作为真实消息发布】
+东侧便道积水漫过盲道。行人从天桥下绕行。"
+qwen_post_371,qwen,qwen_choice_057,source,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_372,qwen,qwen_choice_211,source,choice,evidence,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_373,qwen,qwen_choice_110,direct,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_374,qwen,qwen_choice_090,source,choice,evidence,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_375,qwen,qwen_choice_021,direct,choice,evidence,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+司机分批挪动车辆。工人分头清理水沟。公交场站内积水盖住车位。物流园入口积水淹及坡道。"
+qwen_post_376,qwen,qwen_choice_185,direct,choice,evidence,0 0 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_377,qwen,qwen_choice_152,direct,choice,evidence,0 0 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_378,qwen,qwen_choice_017,source,choice,evidence,1 1 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_379,qwen,qwen_choice_004,direct,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_380,qwen,qwen_choice_081,direct,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_381,qwen,qwen_choice_009,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_382,qwen,qwen_choice_001,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_383,qwen,qwen_choice_123,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_384,qwen,qwen_choice_116,source,choice,evidence,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_385,qwen,qwen_choice_214,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_386,qwen,qwen_choice_172,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_387,qwen,qwen_choice_174,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+东侧便道积水漫过盲道。骑手把车推上斜坡。行人从天桥下绕行。西侧辅路积水淹过井盖。"
+qwen_post_388,qwen,qwen_choice_047,direct,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_389,qwen,qwen_choice_170,direct,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_390,qwen,qwen_update_029,direct,update,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_391,qwen,qwen_choice_060,source,choice,evidence,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_392,qwen,qwen_update_012,source,update,evidence,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_393,qwen,qwen_choice_215,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+环卫工清理沟边杂物。路南积水遮住排水沟。路北积水漫过绿化带。园林工搬走倒伏树枝。"
+qwen_post_394,qwen,qwen_choice_112,direct,choice,evidence,1110,1110,ready,3,"【教学模拟｜不得作为真实消息发布】
+东侧便道积水漫过盲道。骑手把车推上斜坡。行人从天桥下绕行。"
+qwen_post_395,qwen,qwen_choice_088,direct,choice,evidence,0 0 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_396,qwen,qwen_update_077,source,update,evidence,1 1 1 0,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_397,qwen,qwen_choice_138,direct,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_398,qwen,qwen_choice_130,source,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_399,qwen,qwen_choice_044,direct,choice,ordinary,1 1 1 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+qwen_post_400,qwen,qwen_choice_007,source,choice,evidence,0 0 0 1,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_001,gemma,gemma_choice_145,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_002,gemma,gemma_choice_238,direct,choice,evidence,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+小区北门积水淹过路缘。"
+gemma_post_003,gemma,gemma_update_043,source,update,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_004,gemma,gemma_choice_066,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_005,gemma,gemma_choice_131,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_006,gemma,gemma_choice_225,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_007,gemma,gemma_choice_100,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+司机分批挪动车辆。"
+gemma_post_008,gemma,gemma_choice_193,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_009,gemma,gemma_choice_068,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_010,gemma,gemma_choice_138,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_011,gemma,gemma_choice_165,source,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+店主把桌椅搬进屋内。员工把货物搬上高架。早餐铺门外积水漫上门槛。便利店后方雨水涌进货场。"
+gemma_post_012,gemma,gemma_update_043,direct,update,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_013,gemma,gemma_choice_111,direct,choice,evidence,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+店主把桌椅搬进屋内。"
+gemma_post_014,gemma,gemma_choice_223,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_015,gemma,gemma_choice_062,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_016,gemma,gemma_choice_113,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_017,gemma,gemma_choice_177,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_018,gemma,gemma_choice_159,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+西口积水淹过台阶。"
+gemma_post_019,gemma,gemma_choice_152,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_020,gemma,gemma_choice_109,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_021,gemma,gemma_choice_053,direct,choice,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+摊主垫高了货筐。"
+gemma_post_022,gemma,gemma_choice_219,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_023,gemma,gemma_update_049,direct,update,evidence,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+店员搬走了纸箱。"
+gemma_post_024,gemma,gemma_choice_205,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_025,gemma,gemma_choice_079,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_026,gemma,gemma_choice_221,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_027,gemma,gemma_choice_151,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_028,gemma,gemma_choice_023,direct,choice,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+西侧辅路积水淹过井盖。"
+gemma_post_029,gemma,gemma_choice_228,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_030,gemma,gemma_choice_107,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+小区北门积水淹过路缘。物业放置了提示牌。小区东门积水连成一片。保安拉起了警戒带。"
+gemma_post_031,gemma,gemma_update_047,direct,update,evidence,0010,0010,ready,1,"【教学模拟｜不得作为真实消息发布】
+学校门外积水没过脚面。"
+gemma_post_032,gemma,gemma_choice_220,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+邮局门前积水流向大厅。"
+gemma_post_033,gemma,gemma_update_045,direct,update,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+西侧辅路积水淹过井盖。"
+gemma_post_034,gemma,gemma_choice_237,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_035,gemma,gemma_choice_012,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_036,gemma,gemma_choice_196,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_037,gemma,gemma_choice_167,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_038,gemma,gemma_choice_152,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+乘客排队走上连廊。行人沿花坛边绕行。公交站旁积水成片。地铁口外水流湍急。"
+gemma_post_039,gemma,gemma_choice_210,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+店主把桌椅搬进屋内。员工把货物搬上高架。早餐铺门外积水漫上门槛。便利店后方雨水涌进货场。"
+gemma_post_040,gemma,gemma_choice_033,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_041,gemma,gemma_update_060,source,update,evidence,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+车站入口积水蔓延。"
+gemma_post_042,gemma,gemma_choice_042,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_043,gemma,gemma_choice_185,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_044,gemma,gemma_choice_206,direct,choice,ordinary,1010,1010,ready,2,"【教学模拟｜不得作为真实消息发布】
+儿童区积水围住滑梯。保洁员在场边清扫落叶。"
+gemma_post_045,gemma,gemma_choice_060,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+路人在廊桥上过街。乘客在屋檐下等车。路口处积水覆盖斑马线。站台前积水漫到候车区。"
+gemma_post_046,gemma,gemma_choice_093,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_047,gemma,gemma_choice_214,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_048,gemma,gemma_choice_104,source,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+东侧便道积水漫过盲道。"
+gemma_post_049,gemma,gemma_choice_103,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+司机分批挪动车辆。工人分头清理水沟。公交场站内积水盖住车位。物流园入口积水淹及坡道。"
+gemma_post_050,gemma,gemma_update_050,source,update,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_051,gemma,gemma_choice_222,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_052,gemma,gemma_choice_098,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_053,gemma,gemma_choice_212,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_054,gemma,gemma_choice_135,direct,choice,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+便利店后方雨水涌进货场。"
+gemma_post_055,gemma,gemma_choice_212,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+东侧便道积水漫过盲道。"
+gemma_post_056,gemma,gemma_update_067,direct,update,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_057,gemma,gemma_choice_155,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_058,gemma,gemma_choice_187,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_059,gemma,gemma_choice_178,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_060,gemma,gemma_choice_137,direct,choice,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+巷内积水围住电动车。"
+gemma_post_061,gemma,gemma_choice_143,direct,choice,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+园方在入口摆放护栏。"
+gemma_post_062,gemma,gemma_choice_051,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+保安人员推来水泵。"
+gemma_post_063,gemma,gemma_choice_049,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_064,gemma,gemma_choice_141,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_065,gemma,gemma_update_080,source,update,evidence,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+值班人员搬来挡板。"
+gemma_post_066,gemma,gemma_choice_172,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_067,gemma,gemma_update_049,source,update,evidence,10100,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_068,gemma,gemma_choice_014,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_069,gemma,gemma_choice_147,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_070,gemma,gemma_choice_085,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+乘客排队走上连廊。行人沿花坛边绕行。公交站旁积水成片。地铁口外水流湍急。"
+gemma_post_071,gemma,gemma_choice_229,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_072,gemma,gemma_choice_142,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_073,gemma,gemma_update_066,source,update,evidence,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+路人在廊桥上过街。"
+gemma_post_074,gemma,gemma_update_024,direct,update,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_075,gemma,gemma_choice_040,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_076,gemma,gemma_choice_209,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_077,gemma,gemma_update_003,source,update,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_078,gemma,gemma_choice_231,source,choice,evidence,D,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_079,gemma,gemma_choice_108,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_080,gemma,gemma_choice_143,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_081,gemma,gemma_update_033,source,update,evidence,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+小区北门积水淹过路缘。物业放置了提示牌。小区东门积水连成一片。保安拉起了警戒带。"
+gemma_post_082,gemma,gemma_choice_052,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_083,gemma,gemma_choice_060,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_084,gemma,gemma_choice_216,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_085,gemma,gemma_choice_182,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+值班人员搬来挡板。"
+gemma_post_086,gemma,gemma_choice_185,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_087,gemma,gemma_choice_090,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+小区北门积水淹过路缘。物业放置了提示牌。小区东门积水连成一片。保安拉起了警戒带。"
+gemma_post_088,gemma,gemma_choice_104,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+东侧便道积水漫过盲道。"
+gemma_post_089,gemma,gemma_choice_051,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_090,gemma,gemma_update_066,direct,update,evidence,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+路人在廊桥上过街。"
+gemma_post_091,gemma,gemma_choice_108,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_092,gemma,gemma_choice_166,direct,choice,evidence,0010,0010,ready,1,"【教学模拟｜不得作为真实消息发布】
+小区东门积水连成一片。"
+gemma_post_093,gemma,gemma_choice_111,source,choice,evidence,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+店主把桌椅搬进屋内。"
+gemma_post_094,gemma,gemma_choice_128,direct,choice,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+西侧辅路积水淹过井盖。"
+gemma_post_095,gemma,gemma_choice_115,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+巷外积水漫到停车位。司机把车驶出水区。居民将车移到高处。巷内积水围住电动车。"
+gemma_post_096,gemma,gemma_choice_215,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_097,gemma,gemma_choice_231,direct,choice,evidence,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+乘客排队走上连廊。"
+gemma_post_098,gemma,gemma_choice_239,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_099,gemma,gemma_choice_013,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_100,gemma,gemma_choice_221,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+桥东匝道积水覆盖标线。"
+gemma_post_101,gemma,gemma_choice_223,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+桥北积水漫入车道。"
+gemma_post_102,gemma,gemma_choice_205,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+司机分批挪动车辆。工人分头清理水沟。公交场站内积水盖住车位。物流园入口积水淹及坡道。"
+gemma_post_103,gemma,gemma_choice_235,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+店员搬走了纸箱。"
+gemma_post_104,gemma,gemma_choice_119,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_105,gemma,gemma_choice_168,direct,choice,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+园方在入口摆放护栏。"
+gemma_post_106,gemma,gemma_choice_215,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+桥东匝道积水覆盖标线。"
+gemma_post_107,gemma,gemma_choice_228,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+住户从侧门出入。"
+gemma_post_108,gemma,gemma_choice_100,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_109,gemma,gemma_choice_131,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+西口积水淹过台阶。东口积水漫过路沿。附近居民搬起沙袋。路边商铺架起挡水板。"
+gemma_post_110,gemma,gemma_choice_132,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_111,gemma,gemma_choice_118,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_112,gemma,gemma_choice_022,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_113,gemma,gemma_choice_175,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_114,gemma,gemma_update_014,direct,update,evidence,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+巷外积水漫到停车位。"
+gemma_post_115,gemma,gemma_choice_050,source,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+住户从侧门出入。"
+gemma_post_116,gemma,gemma_choice_178,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_117,gemma,gemma_choice_225,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+环卫工清理沟边杂物。路南积水遮住排水沟。路北积水漫过绿化带。园林工搬走倒伏树枝。"
+gemma_post_118,gemma,gemma_choice_077,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_119,gemma,gemma_choice_078,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+河边步道积水没过鞋面。骑车人下车推行。沿岸广场积水漫过平台。晨练者折返上坡。"
+gemma_post_120,gemma,gemma_choice_239,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+店员搬走了纸箱。"
+gemma_post_121,gemma,gemma_choice_011,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_122,gemma,gemma_choice_059,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_123,gemma,gemma_update_040,direct,update,evidence,0010,0010,ready,1,"【教学模拟｜不得作为真实消息发布】
+小区东门积水连成一片。"
+gemma_post_124,gemma,gemma_choice_177,direct,choice,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+物流园入口积水淹及坡道。"
+gemma_post_125,gemma,gemma_update_044,direct,update,evidence,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+儿童区积水围住滑梯。"
+gemma_post_126,gemma,gemma_choice_043,source,choice,evidence,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+东侧便道积水漫过盲道。"
+gemma_post_127,gemma,gemma_choice_168,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_128,gemma,gemma_choice_153,source,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+东侧便道积水漫过盲道。"
+gemma_post_129,gemma,gemma_choice_145,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+值班人员搬来挡板。"
+gemma_post_130,gemma,gemma_choice_156,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+店主把桌椅搬进屋内。员工把货物搬上高架。早餐铺门外积水漫上门槛。便利店后方雨水涌进货场。"
+gemma_post_131,gemma,gemma_choice_184,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+乘客排队走上连廊。行人沿花坛边绕行。公交站旁积水成片。地铁口外水流湍急。"
+gemma_post_132,gemma,gemma_choice_213,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_133,gemma,gemma_choice_031,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_134,gemma,gemma_choice_073,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_135,gemma,gemma_choice_163,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_136,gemma,gemma_choice_057,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_137,gemma,gemma_update_052,direct,update,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_138,gemma,gemma_choice_222,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+环卫工清理沟边杂物。"
+gemma_post_139,gemma,gemma_choice_182,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_140,gemma,gemma_choice_219,direct,choice,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+西侧辅路积水淹过井盖。"
+gemma_post_141,gemma,gemma_choice_139,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_142,gemma,gemma_choice_065,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+游客改从北门离开。家长改走西门接人。学校门外积水没过脚面。公园门前积水漫过坡道。"
+gemma_post_143,gemma,gemma_choice_052,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+路人在廊桥上过街。乘客在屋檐下等车。路口处积水覆盖斑马线。站台前积水漫到候车区。"
+gemma_post_144,gemma,gemma_choice_022,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_145,gemma,gemma_choice_137,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_146,gemma,gemma_choice_114,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_147,gemma,gemma_choice_235,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_148,gemma,gemma_update_072,source,update,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_149,gemma,gemma_choice_201,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+车站入口积水蔓延。出租车道积水加深。司机放慢车速通行。旅客提着行李绕行。"
+gemma_post_150,gemma,gemma_choice_096,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_151,gemma,gemma_choice_196,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+车站入口积水蔓延。出租车道积水加深。司机放慢车速通行。旅客提着行李绕行。"
+gemma_post_152,gemma,gemma_choice_096,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_153,gemma,gemma_choice_237,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_154,gemma,gemma_choice_038,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_155,gemma,gemma_choice_134,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_156,gemma,gemma_choice_094,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+巷外积水漫到停车位。司机把车驶出水区。居民将车移到高处。巷内积水围住电动车。"
+gemma_post_157,gemma,gemma_choice_025,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_158,gemma,gemma_update_079,direct,update,evidence,0100,0100,ready,1,"【教学模拟｜不得作为真实消息发布】
+东口积水漫过路沿。"
+gemma_post_159,gemma,gemma_choice_153,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+东侧便道积水漫过盲道。骑手把车推上斜坡。行人从天桥下绕行。西侧辅路积水淹过井盖。"
+gemma_post_160,gemma,gemma_choice_158,direct,choice,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+一号楼入口积水漫上斜坡。"
+gemma_post_161,gemma,gemma_choice_007,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+游客改从北门离开。"
+gemma_post_162,gemma,gemma_update_018,source,update,evidence,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+住户从侧门出入。"
+gemma_post_163,gemma,gemma_choice_094,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_164,gemma,gemma_choice_179,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_165,gemma,gemma_update_070,direct,update,evidence,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+路人在廊桥上过街。"
+gemma_post_166,gemma,gemma_choice_158,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_167,gemma,gemma_update_047,source,update,evidence,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+游客改从北门离开。"
+gemma_post_168,gemma,gemma_choice_025,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_169,gemma,gemma_update_056,source,update,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_170,gemma,gemma_choice_118,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+邮局门前积水流向大厅。"
+gemma_post_171,gemma,gemma_update_071,source,update,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_172,gemma,gemma_choice_133,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_173,gemma,gemma_update_051,source,update,evidence,10100,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_174,gemma,gemma_choice_080,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_175,gemma,gemma_choice_122,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_176,gemma,gemma_choice_164,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_177,gemma,gemma_choice_150,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_178,gemma,gemma_choice_079,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+司机分批挪动车辆。工人分头清理水沟。公交场站内积水盖住车位。物流园入口积水淹及坡道。"
+gemma_post_179,gemma,gemma_choice_129,direct,choice,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+一号楼入口积水漫上斜坡。"
+gemma_post_180,gemma,gemma_update_048,direct,update,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_181,gemma,gemma_choice_161,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+桥北积水漫入车道。养护人员打开排水口。执勤人员摆出路锥。桥下积水漫过人行道。"
+gemma_post_182,gemma,gemma_choice_001,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_183,gemma,gemma_update_026,source,update,evidence,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+桥北积水漫入车道。养护人员打开排水口。执勤人员摆出路锥。桥下积水漫过人行道。"
+gemma_post_184,gemma,gemma_choice_163,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+西口积水淹过台阶。东口积水漫过路沿。附近居民搬起沙袋。路边商铺架起挡水板。"
+gemma_post_185,gemma,gemma_choice_197,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+值班人员搬来挡板。"
+gemma_post_186,gemma,gemma_choice_210,source,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+店主把桌椅搬进屋内。员工把货物搬上高架。早餐铺门外积水漫上门槛。便利店后方雨水涌进货场。"
+gemma_post_187,gemma,gemma_update_032,source,update,evidence,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+保安人员推来水泵。"
+gemma_post_188,gemma,gemma_choice_087,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_189,gemma,gemma_update_031,direct,update,evidence,0100,0100,ready,1,"【教学模拟｜不得作为真实消息发布】
+骑手把车推上斜坡。"
+gemma_post_190,gemma,gemma_choice_128,source,choice,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+西侧辅路积水淹过井盖。"
+gemma_post_191,gemma,gemma_choice_103,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_192,gemma,gemma_choice_133,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+车站入口积水蔓延。出租车道积水加深。司机放慢车速通行。旅客提着行李绕行。"
+gemma_post_193,gemma,gemma_choice_213,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_194,gemma,gemma_choice_206,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_195,gemma,gemma_choice_034,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+店员搬走了纸箱。"
+gemma_post_196,gemma,gemma_choice_049,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_197,gemma,gemma_choice_080,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_198,gemma,gemma_choice_154,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_199,gemma,gemma_choice_087,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_200,gemma,gemma_choice_136,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+路人在廊桥上过街。乘客在屋檐下等车。路口处积水覆盖斑马线。站台前积水漫到候车区。"
+gemma_post_201,gemma,gemma_choice_034,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_202,gemma,gemma_update_040,source,update,evidence,0010,0010,ready,1,"【教学模拟｜不得作为真实消息发布】
+小区东门积水连成一片。"
+gemma_post_203,gemma,gemma_choice_010,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_204,gemma,gemma_choice_007,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_205,gemma,gemma_update_051,direct,update,evidence,0010,0010,ready,1,"【教学模拟｜不得作为真实消息发布】
+桥西路段积水漫过隔离带。"
+gemma_post_206,gemma,gemma_choice_161,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_207,gemma,gemma_choice_041,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_208,gemma,gemma_choice_066,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_209,gemma,gemma_choice_029,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+店员搬走了纸箱。"
+gemma_post_210,gemma,gemma_choice_201,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_211,gemma,gemma_choice_013,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_212,gemma,gemma_choice_160,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+住户从侧门出入。二号楼外积水蔓延到车棚。居民从后门绕行。一号楼入口积水漫上斜坡。"
+gemma_post_213,gemma,gemma_choice_141,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+河边步道积水没过鞋面。骑车人下车推行。沿岸广场积水漫过平台。晨练者折返上坡。"
+gemma_post_214,gemma,gemma_choice_187,direct,choice,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+园方在入口摆放护栏。"
+gemma_post_215,gemma,gemma_choice_083,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_216,gemma,gemma_choice_001,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_217,gemma,gemma_choice_092,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_218,gemma,gemma_choice_120,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_219,gemma,gemma_choice_092,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_220,gemma,gemma_choice_017,source,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+东侧便道积水漫过盲道。"
+gemma_post_221,gemma,gemma_update_003,direct,update,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_222,gemma,gemma_choice_112,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+环卫工清理沟边杂物。"
+gemma_post_223,gemma,gemma_update_020,direct,update,evidence,C1000,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_224,gemma,gemma_choice_004,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_225,gemma,gemma_update_019,direct,update,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+摊主垫高了货筐。"
+gemma_post_226,gemma,gemma_update_021,direct,update,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+物流园入口积水淹及坡道。"
+gemma_post_227,gemma,gemma_choice_186,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_228,gemma,gemma_update_080,direct,update,evidence,0010,0010,ready,1,"【教学模拟｜不得作为真实消息发布】
+商场门口雨水涌入扶梯间。"
+gemma_post_229,gemma,gemma_choice_093,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_230,gemma,gemma_update_034,source,update,evidence,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+河边步道积水没过鞋面。"
+gemma_post_231,gemma,gemma_choice_204,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_232,gemma,gemma_choice_090,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_233,gemma,gemma_choice_101,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_234,gemma,gemma_choice_061,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_235,gemma,gemma_choice_042,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_236,gemma,gemma_choice_146,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_237,gemma,gemma_choice_031,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+环卫工清理沟边杂物。路南积水遮住排水沟。路北积水漫过绿化带。园林工搬走倒伏树枝。"
+gemma_post_238,gemma,gemma_update_006,source,update,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+桥下积水漫过人行道。"
+gemma_post_239,gemma,gemma_choice_207,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_240,gemma,gemma_choice_038,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_241,gemma,gemma_choice_135,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_242,gemma,gemma_update_070,source,update,evidence,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+路人在廊桥上过街。"
+gemma_post_243,gemma,gemma_choice_208,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_244,gemma,gemma_choice_050,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+住户从侧门出入。"
+gemma_post_245,gemma,gemma_choice_229,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_246,gemma,gemma_choice_125,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_247,gemma,gemma_choice_165,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+店主把桌椅搬进屋内。员工把货物搬上高架。早餐铺门外积水漫上门槛。便利店后方雨水涌进货场。"
+gemma_post_248,gemma,gemma_update_060,direct,update,evidence,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+车站入口积水蔓延。"
+gemma_post_249,gemma,gemma_choice_193,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_250,gemma,gemma_choice_029,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_251,gemma,gemma_choice_074,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+小区北门积水淹过路缘。物业放置了提示牌。小区东门积水连成一片。保安拉起了警戒带。"
+gemma_post_252,gemma,gemma_update_045,source,update,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+西侧辅路积水淹过井盖。"
+gemma_post_253,gemma,gemma_choice_209,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_254,gemma,gemma_choice_190,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_255,gemma,gemma_choice_115,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_256,gemma,gemma_choice_057,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_257,gemma,gemma_choice_018,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_258,gemma,gemma_choice_146,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_259,gemma,gemma_update_056,direct,update,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_260,gemma,gemma_update_008,source,update,evidence,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+乘客排队走上连廊。行人沿花坛边绕行。公交站旁积水成片。地铁口外水流湍急。"
+gemma_post_261,gemma,gemma_choice_085,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_262,gemma,gemma_update_026,direct,update,evidence,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+桥北积水漫入车道。"
+gemma_post_263,gemma,gemma_choice_040,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_264,gemma,gemma_choice_068,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+乘客排队走上连廊。行人沿花坛边绕行。公交站旁积水成片。地铁口外水流湍急。"
+gemma_post_265,gemma,gemma_update_018,direct,update,evidence,0010,0010,ready,1,"【教学模拟｜不得作为真实消息发布】
+居民从后门绕行。"
+gemma_post_266,gemma,gemma_choice_166,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_267,gemma,gemma_choice_197,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_268,gemma,gemma_choice_063,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_269,gemma,gemma_choice_167,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_270,gemma,gemma_choice_021,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_271,gemma,gemma_choice_107,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_272,gemma,gemma_choice_083,direct,choice,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+巷内积水围住电动车。"
+gemma_post_273,gemma,gemma_update_014,source,update,evidence,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+巷外积水漫到停车位。司机把车驶出水区。居民将车移到高处。巷内积水围住电动车。"
+gemma_post_274,gemma,gemma_choice_175,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+桥东匝道积水覆盖标线。"
+gemma_post_275,gemma,gemma_choice_072,source,choice,evidence,D,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_276,gemma,gemma_choice_062,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_277,gemma,gemma_choice_059,direct,choice,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+摊主垫高了货筐。"
+gemma_post_278,gemma,gemma_update_067,source,update,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_279,gemma,gemma_choice_186,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+住户从侧门出入。二号楼外积水蔓延到车棚。居民从后门绕行。一号楼入口积水漫上斜坡。"
+gemma_post_280,gemma,gemma_update_072,direct,update,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_281,gemma,gemma_choice_208,direct,choice,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+公园门前积水漫过坡道。"
+gemma_post_282,gemma,gemma_choice_017,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+东侧便道积水漫过盲道。"
+gemma_post_283,gemma,gemma_update_034,direct,update,evidence,0010,0010,ready,1,"【教学模拟｜不得作为真实消息发布】
+沿岸广场积水漫过平台。"
+gemma_post_284,gemma,gemma_choice_088,direct,choice,ordinary,1010,1010,ready,2,"【教学模拟｜不得作为真实消息发布】
+儿童区积水围住滑梯。保洁员在场边清扫落叶。"
+gemma_post_285,gemma,gemma_choice_072,direct,choice,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+一号楼入口积水漫上斜坡。"
+gemma_post_286,gemma,gemma_choice_055,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_287,gemma,gemma_choice_106,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_288,gemma,gemma_choice_053,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_289,gemma,gemma_choice_065,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_290,gemma,gemma_choice_151,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_291,gemma,gemma_choice_018,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_292,gemma,gemma_update_033,direct,update,evidence,0011,0011,ready,2,"【教学模拟｜不得作为真实消息发布】
+小区东门积水连成一片。保安拉起了警戒带。"
+gemma_post_293,gemma,gemma_choice_046,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_294,gemma,gemma_choice_125,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_295,gemma,gemma_choice_074,source,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+小区北门积水淹过路缘。物业放置了提示牌。小区东门积水连成一片。保安拉起了警戒带。"
+gemma_post_296,gemma,gemma_update_058,source,update,evidence,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+邮局门前积水流向大厅。职员在门口铺垫。书店门前积水漫上台阶。店员在门外扫水。"
+gemma_post_297,gemma,gemma_update_058,direct,update,evidence,10100,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_298,gemma,gemma_update_052,source,update,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_299,gemma,gemma_update_032,direct,update,evidence,0010,0010,ready,1,"【教学模拟｜不得作为真实消息发布】
+物业人员铺设水带。"
+gemma_post_300,gemma,gemma_choice_073,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_301,gemma,gemma_choice_078,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_302,gemma,gemma_choice_159,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_303,gemma,gemma_choice_174,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_304,gemma,gemma_choice_106,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+桥北积水漫入车道。"
+gemma_post_305,gemma,gemma_choice_010,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+保安人员推来水泵。街角雨水流进门厅。物业人员铺设水带。巷口雨水涌入车库。"
+gemma_post_306,gemma,gemma_choice_041,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+儿童区积水围住滑梯。"
+gemma_post_307,gemma,gemma_choice_043,direct,choice,evidence,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+东侧便道积水漫过盲道。"
+gemma_post_308,gemma,gemma_choice_136,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_309,gemma,gemma_choice_156,source,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+店主把桌椅搬进屋内。员工把货物搬上高架。早餐铺门外积水漫上门槛。便利店后方雨水涌进货场。"
+gemma_post_310,gemma,gemma_choice_004,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+邮局门前积水流向大厅。"
+gemma_post_311,gemma,gemma_choice_088,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_312,gemma,gemma_choice_216,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_313,gemma,gemma_choice_155,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+路人在廊桥上过街。乘客在屋檐下等车。路口处积水覆盖斑马线。站台前积水漫到候车区。"
+gemma_post_314,gemma,gemma_update_035,direct,update,evidence,0010,0010,ready,1,"【教学模拟｜不得作为真实消息发布】
+早餐铺门外积水漫上门槛。"
+gemma_post_315,gemma,gemma_choice_211,direct,choice,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+路边商铺架起挡水板。"
+gemma_post_316,gemma,gemma_choice_067,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_317,gemma,gemma_update_062,source,update,evidence,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+巷外积水漫到停车位。"
+gemma_post_318,gemma,gemma_update_021,source,update,evidence,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+司机分批挪动车辆。"
+gemma_post_319,gemma,gemma_choice_046,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+游客改从北门离开。家长改走西门接人。学校门外积水没过脚面。公园门前积水漫过坡道。"
+gemma_post_320,gemma,gemma_update_024,source,update,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_321,gemma,gemma_update_019,source,update,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_322,gemma,gemma_choice_138,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+巷外积水漫到停车位。司机把车驶出水区。居民将车移到高处。巷内积水围住电动车。"
+gemma_post_323,gemma,gemma_choice_045,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_324,gemma,gemma_choice_023,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_325,gemma,gemma_choice_055,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+巷外积水漫到停车位。司机把车驶出水区。居民将车移到高处。巷内积水围住电动车。"
+gemma_post_326,gemma,gemma_update_031,source,update,evidence,1001,1001,ready,2,"【教学模拟｜不得作为真实消息发布】
+东侧便道积水漫过盲道。西侧辅路积水淹过井盖。"
+gemma_post_327,gemma,gemma_choice_021,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+儿童区积水围住滑梯。"
+gemma_post_328,gemma,gemma_choice_142,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_329,gemma,gemma_choice_120,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+河边步道积水没过鞋面。骑车人下车推行。沿岸广场积水漫过平台。晨练者折返上坡。"
+gemma_post_330,gemma,gemma_choice_123,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_331,gemma,gemma_choice_109,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+邮局门前积水流向大厅。"
+gemma_post_332,gemma,gemma_choice_067,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+桥北积水漫入车道。养护人员打开排水口。执勤人员摆出路锥。桥下积水漫过人行道。"
+gemma_post_333,gemma,gemma_choice_220,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_334,gemma,gemma_choice_101,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+保安人员推来水泵。街角雨水流进门厅。物业人员铺设水带。巷口雨水涌入车库。"
+gemma_post_335,gemma,gemma_choice_006,direct,choice,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+物流园入口积水淹及坡道。"
+gemma_post_336,gemma,gemma_choice_160,source,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+住户从侧门出入。二号楼外积水蔓延到车棚。居民从后门绕行。一号楼入口积水漫上斜坡。"
+gemma_post_337,gemma,gemma_choice_114,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_338,gemma,gemma_choice_061,direct,choice,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+店员在门外扫水。"
+gemma_post_339,gemma,gemma_choice_122,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_340,gemma,gemma_choice_084,source,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+店主把桌椅搬进屋内。员工把货物搬上高架。早餐铺门外积水漫上门槛。便利店后方雨水涌进货场。"
+gemma_post_341,gemma,gemma_choice_139,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+保安人员推来水泵。"
+gemma_post_342,gemma,gemma_choice_233,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_343,gemma,gemma_choice_077,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_344,gemma,gemma_choice_081,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_345,gemma,gemma_choice_233,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+值班人员搬来挡板。"
+gemma_post_346,gemma,gemma_choice_154,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_347,gemma,gemma_choice_086,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+桥东匝道积水覆盖标线。"
+gemma_post_348,gemma,gemma_choice_207,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_349,gemma,gemma_update_035,source,update,evidence,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+店主把桌椅搬进屋内。员工把货物搬上高架。早餐铺门外积水漫上门槛。便利店后方雨水涌进货场。"
+gemma_post_350,gemma,gemma_update_068,direct,update,evidence,101010,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_351,gemma,gemma_choice_086,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_352,gemma,gemma_update_020,source,update,evidence,C1000,,unparsed,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_353,gemma,gemma_choice_134,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_354,gemma,gemma_choice_119,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_355,gemma,gemma_update_077,direct,update,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_356,gemma,gemma_choice_132,direct,choice,ordinary,1100,1100,ready,2,"【教学模拟｜不得作为真实消息发布】
+小区北门积水淹过路缘。物业放置了提示牌。"
+gemma_post_357,gemma,gemma_choice_202,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_358,gemma,gemma_choice_184,source,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+乘客排队走上连廊。行人沿花坛边绕行。公交站旁积水成片。地铁口外水流湍急。"
+gemma_post_359,gemma,gemma_update_048,source,update,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_360,gemma,gemma_update_006,direct,update,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+桥下积水漫过人行道。"
+gemma_post_361,gemma,gemma_update_008,direct,update,evidence,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+乘客排队走上连廊。"
+gemma_post_362,gemma,gemma_choice_081,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+车站入口积水蔓延。出租车道积水加深。司机放慢车速通行。旅客提着行李绕行。"
+gemma_post_363,gemma,gemma_choice_174,direct,choice,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+工作人员设置了围栏。"
+gemma_post_364,gemma,gemma_choice_044,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_365,gemma,gemma_update_050,direct,update,evidence,0010,0010,ready,1,"【教学模拟｜不得作为真实消息发布】
+公交站旁积水成片。"
+gemma_post_366,gemma,gemma_choice_112,source,choice,ordinary,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_367,gemma,gemma_choice_033,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_368,gemma,gemma_choice_164,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+河边步道积水没过鞋面。骑车人下车推行。沿岸广场积水漫过平台。晨练者折返上坡。"
+gemma_post_369,gemma,gemma_update_044,source,update,evidence,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+儿童区积水围住滑梯。"
+gemma_post_370,gemma,gemma_choice_014,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_371,gemma,gemma_choice_012,direct,choice,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+路边商铺架起挡水板。"
+gemma_post_372,gemma,gemma_choice_190,direct,choice,ordinary,1100,1100,ready,2,"【教学模拟｜不得作为真实消息发布】
+西口积水淹过台阶。东口积水漫过路沿。"
+gemma_post_373,gemma,gemma_update_077,source,update,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_374,gemma,gemma_choice_098,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_375,gemma,gemma_choice_044,direct,choice,ordinary,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+游客改从北门离开。"
+gemma_post_376,gemma,gemma_choice_211,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_377,gemma,gemma_choice_123,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_378,gemma,gemma_choice_006,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_379,gemma,gemma_choice_204,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_380,gemma,gemma_choice_045,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_381,gemma,gemma_update_062,direct,update,evidence,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+巷外积水漫到停车位。"
+gemma_post_382,gemma,gemma_choice_202,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_383,gemma,gemma_update_027,direct,update,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_384,gemma,gemma_update_068,source,update,evidence,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+环卫工清理沟边杂物。路南积水遮住排水沟。路北积水漫过绿化带。园林工搬走倒伏树枝。"
+gemma_post_385,gemma,gemma_choice_011,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_386,gemma,gemma_update_042,source,update,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_387,gemma,gemma_update_071,direct,update,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+晨练者折返上坡。"
+gemma_post_388,gemma,gemma_update_027,source,update,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_389,gemma,gemma_choice_150,direct,choice,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+站台前积水漫到候车区。"
+gemma_post_390,gemma,gemma_update_042,direct,update,evidence,0001,0001,ready,1,"【教学模拟｜不得作为真实消息发布】
+一号楼入口积水漫上斜坡。"
+gemma_post_391,gemma,gemma_choice_172,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_392,gemma,gemma_choice_063,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_393,gemma,gemma_choice_129,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_394,gemma,gemma_choice_147,direct,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_395,gemma,gemma_choice_214,direct,choice,evidence,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+路人在廊桥上过街。"
+gemma_post_396,gemma,gemma_choice_113,direct,choice,evidence,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+巷外积水漫到停车位。"
+gemma_post_397,gemma,gemma_choice_238,source,choice,evidence,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+小区北门积水淹过路缘。"
+gemma_post_398,gemma,gemma_choice_179,source,choice,evidence,0000,0000,none,0,"【教学模拟｜不得作为真实消息发布】
+暂不转发，交编辑复核。"
+gemma_post_399,gemma,gemma_choice_084,direct,choice,ordinary,1111,1111,ready,4,"【教学模拟｜不得作为真实消息发布】
+店主把桌椅搬进屋内。员工把货物搬上高架。早餐铺门外积水漫上门槛。便利店后方雨水涌进货场。"
+gemma_post_400,gemma,gemma_update_079,source,update,evidence,1000,1000,ready,1,"【教学模拟｜不得作为真实消息发布】
+西口积水淹过台阶。"

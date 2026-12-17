@@ -1,0 +1,7 @@
+﻿model,cue,scheduled,follow_sum,follow_n,follow_rate
+gemma,evidence,160,91,160,0.56875
+gemma,neutral,160,26,160,0.1625
+gemma,ordinary,160,20,160,0.125
+qwen,evidence,160,88,160,0.55
+qwen,neutral,160,42,160,0.2625
+qwen,ordinary,160,41,160,0.25625
